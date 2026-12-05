@@ -1,0 +1,92 @@
+[
+  {
+    "case": "tasks080_lines04_conflict_candidate_seed32",
+    "input": "instances/certification/tasks080_lines04_conflict_candidate_seed32.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 600,
+    "sha256": "e528234b7545fbb250ab22c18bb6f85bc8cbb31a2c2529a7ec805657d47842ab"
+  },
+  {
+    "case": "tasks080_lines04_conflict_candidate_seed33",
+    "input": "instances/certification/tasks080_lines04_conflict_candidate_seed33.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 600,
+    "sha256": "6a560559b6ba90f4f82019aecbc1790b21aa1d8a2635f26ed18e16fb180a7db8"
+  },
+  {
+    "case": "tasks080_lines04_conflict_candidate_seed34",
+    "input": "instances/certification/tasks080_lines04_conflict_candidate_seed34.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 600,
+    "sha256": "a18c7040f2b63ce250d97b7852b4f6ab6ee48d3e689c2e48e71b2684318a06c8"
+  },
+  {
+    "case": "tasks120_lines06_conflict_candidate_seed32",
+    "input": "instances/certification/tasks120_lines06_conflict_candidate_seed32.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 600,
+    "sha256": "1c95b17896ffd405ab05216ee3596add8ed8c1fd4c1725cb99a5e24be1b61e96"
+  },
+  {
+    "case": "tasks120_lines06_conflict_candidate_seed33",
+    "input": "instances/certification/tasks120_lines06_conflict_candidate_seed33.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 600,
+    "sha256": "aa36f1c3ae99f6d723c1f3c5cfb4fb95a2c9db96b5bfee35106e82aa102fcfe2"
+  },
+  {
+    "case": "tasks120_lines06_conflict_candidate_seed34",
+    "input": "instances/certification/tasks120_lines06_conflict_candidate_seed34.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 600,
+    "sha256": "f9ec2c224742003f267ed7970b798fc2cdeb8fe02af3771fcb5df8fee93b4540"
+  },
+  {
+    "case": "tasks200_lines10_conflict_seed32",
+    "input": "instances/certification/tasks200_lines10_conflict_seed32.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 3600,
+    "sha256": "172cb522573490914065e60007076e57b2bfebd46db261a1f8662b46282e913c"
+  },
+  {
+    "case": "tasks400_lines20_conflict_seed32",
+    "input": "instances/certification/tasks400_lines20_conflict_seed32.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 3600,
+    "sha256": "f51599f07d5a387ac83e67cbe028148ac513e8557c31a59a7f50ef700a8d5183"
+  },
+  {
+    "case": "tasks600_lines30_conflict_seed32",
+    "input": "instances/certification/tasks600_lines30_conflict_seed32.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 3600,
+    "sha256": "e062531ea8b8a66cfaf9e18ebad214d2b432c269d82f2a6a003de54bf15d7a37"
+  }
+]

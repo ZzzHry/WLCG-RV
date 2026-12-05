@@ -1,0 +1,16 @@
+{
+  "case": "n20_s2101",
+  "input": "sub\\exp\\fig8_2026_papers_20261128\\inputs\\n20_s2101.json",
+  "method": "dmshoa",
+  "seed": 43,
+  "budget": 60,
+  "outer_elapsed": 56.40538969999761,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 620.51,
+  "initial": 591.13,
+  "population_profit": 600.9899999999999,
+  "evaluations": 429,
+  "requests": 434,
+  "raw_sha256": "0cb351f5f86211cb46131e9c3bfda31ff1e611d07c95c5479fae21701b3c8de0"
+}

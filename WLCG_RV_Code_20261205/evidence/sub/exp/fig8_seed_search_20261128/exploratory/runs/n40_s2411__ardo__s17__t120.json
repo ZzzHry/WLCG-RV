@@ -1,0 +1,16 @@
+{
+  "case": "n40_s2411",
+  "input": "sub\\exp\\fig8_seed_search_20261128\\inputs\\n40_s2411.json",
+  "method": "ardo",
+  "seed": 17,
+  "budget": 120,
+  "outer_elapsed": 116.83119629998691,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1296.3,
+  "initial": 1249.6,
+  "population_profit": 1278.04,
+  "evaluations": 152,
+  "requests": 163,
+  "raw_sha256": "6519313d65f16f43541450b3b64d3f08070a58ae87dcece399059b4ba4ffa9f2"
+}

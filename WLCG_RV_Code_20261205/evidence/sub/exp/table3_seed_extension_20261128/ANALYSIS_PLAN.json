@@ -1,0 +1,8 @@
+{
+  "primary": "Verified final profit under the original 30-second outer allowance; report old 3, new 7, pooled 10 seeds separately.",
+  "profit_tolerance": 0.000001,
+  "secondary_timing": "First recorded controller event attaining min(final_CG,final_DP), together with first feasible-event time.",
+  "timing_near_tolerance_seconds": 0.05,
+  "missingness": "Every planned run retained; do not present an unconditional method mean when any planned run for that group is late or lacks an incumbent.",
+  "selection": "No stopping at a difference and no post-outcome seed exclusion."
+}

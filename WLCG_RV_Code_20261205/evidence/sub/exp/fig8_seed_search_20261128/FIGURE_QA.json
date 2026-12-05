@@ -1,0 +1,32 @@
+{
+  "reviewed_at_utc": "2026-11-28T11:54:49.382992+00:00",
+  "plot_source_sha256": "b66788b59cc62780041f78576d18387f44bb5f546411a2ce4aaa2c9878fb88fe",
+  "static_preflight": "plot_preflight.json",
+  "static_advisory": "TIFF not exported; editable PDF/SVG and 600 dpi PNG are supplied.",
+  "manual_visual_review": {
+    "performed": true,
+    "render_scale": 1.9,
+    "checks": [
+      "All 30 candidate annotations retain the original CSV values to displayed precision.",
+      "Both footer lines have been removed; reduced lower margin has no clipping or overlaps.",
+      "All row labels, five algorithm labels, 30 annotations and the colorbar remain readable.",
+      "Exploratory selection and n=3/n=4 repetition definitions remain in RESULTS_ZH.md and the protocol.",
+      "Complete-view PDF and all experiment records match the archived original seal; its earlier visual QA remains applicable."
+    ]
+  },
+  "figures": {
+    "candidate_heatmap": {
+      "pdf_sha256": "2e008425577b926eec951c1b9661a2da7d5073695badc5a07e75bc5ba60a9725",
+      "font_audit": "candidate_heatmap_font_audit.json",
+      "collision_audit": "candidate_heatmap_collision_audit.json",
+      "preview": "candidate_heatmap_qa_preview.png"
+    },
+    "all_heatmap": {
+      "pdf_sha256": "10a318496ad692ea812125fcb7263a4a72cf467287d5e9f8b7cabcac14df84de",
+      "font_audit": "all_heatmap_font_audit.json",
+      "collision_audit": "all_heatmap_collision_audit.json",
+      "preview": "all_heatmap_qa_preview.png"
+    }
+  },
+  "revision": "Candidate footer removal requested by user; data and algorithm labels unchanged."
+}

@@ -1,0 +1,22 @@
+\begin{table*}[!t]
+\caption{Profit and Bounds Under the 600- and 3600-Second Protocols}\label{tab:formal}\centering\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrrrr}\toprule
+Instance $N/L$/seed & \multicolumn{4}{c}{Compact CPLEX} & \multicolumn{4}{c}{Whole-line certification}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+& LB & UB & Gap (\%) & Time (s) & LB & UB & Gap (\%) & Time (s)\\\midrule
+\multicolumn{9}{l}{600-second allowance}\\
+80/4/32 & 583.64 & 618.26 & 5.93 & 595.68 & 583.64 & 583.64 & 0.00 & 19.36\\
+80/4/33 & 675.21 & 719.63 & 6.58 & 595.73 & 675.21 & 675.21 & 0.00 & 24.60\\
+80/4/34 & 667.64 & 720.51 & 7.92 & 595.84 & 667.64 & 667.64 & 0.00 & 68.68\\
+120/6/32 & 954.82 & 1007.66 & 5.53 & 595.75 & 963.44 & 963.44 & 0.00 & 36.51\\
+120/6/33 & 1009.46 & 1066.51 & 5.65 & 595.78 & 1012.19 & 1012.19 & 0.00 & 105.57\\
+120/6/34 & 1041.21 & 1097.26 & 5.38 & 595.80 & 1041.21 & 1041.21 & 0.00 & 182.69\\
+\midrule
+\multicolumn{9}{l}{3600-second allowance}\\
+200/10/32 & 1665.80 & 1740.04 & 4.46 & 3602.89 & 1669.89 & 1669.89 & 0.00 & 149.64\\
+400/20/32 & 3193.64 & 3379.16 & 5.81 & 3600.71 & 3227.18 & 3227.18 & 0.00 & 334.14\\
+600/30/32 & --- & --- & --- & 3720.04$^{\dagger}$ & 4785.79 & 4785.79 & 0.00 & 2091.14\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize Allowance is 600 seconds for the first six inputs and 3600 seconds for the last three. Times include startup and evidence persistence, retaining measured soft-deadline overruns. The whole-line configuration certifies every reported profit within tolerance. Dashes denote failure to obtain a saved, verifiable final Compact result on the 600-task input. $^{\dagger}$Measured time to watchdog termination, including a 120-second return/persistence grace beyond the 3600-second target. \end{minipage}
+\end{table*}

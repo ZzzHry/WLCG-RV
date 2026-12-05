@@ -1,0 +1,16 @@
+{
+  "case": "n40_s2203",
+  "input": "sub\\exp\\fig8_2026_papers_20261128\\inputs\\n40_s2203.json",
+  "method": "eooa",
+  "seed": 17,
+  "budget": 120,
+  "outer_elapsed": 116.89607160000014,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1221.56,
+  "initial": 1112.73,
+  "population_profit": 1165.61,
+  "evaluations": 201,
+  "requests": 242,
+  "raw_sha256": "6151268587eff412144fa086b1d328e13e23e130a89c36fd962bd51257fd187c"
+}

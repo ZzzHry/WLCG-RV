@@ -1,0 +1,50 @@
+[
+  {
+    "seconds": 2.293225000030361,
+    "kind": "initial_economic_bound",
+    "lb": null,
+    "ub": 582.2344614963691
+  },
+  {
+    "seconds": 2.5631011000368744,
+    "kind": "complete_pricing_bound",
+    "lb": null,
+    "ub": 582.2344614963691
+  },
+  {
+    "seconds": 2.650575600040611,
+    "kind": "verified_integer",
+    "lb": 466.28,
+    "ub": 582.2344614963691
+  },
+  {
+    "seconds": 9.57187200000044,
+    "kind": "complete_pricing_bound",
+    "lb": 466.28,
+    "ub": 582.2344614963691
+  },
+  {
+    "seconds": 16.750694400048815,
+    "kind": "complete_pricing_bound",
+    "lb": 466.28,
+    "ub": 582.2344614963691
+  },
+  {
+    "seconds": 16.83240620000288,
+    "kind": "verified_integer",
+    "lb": 545.52,
+    "ub": 582.2344614963691
+  },
+  {
+    "seconds": 27.43250320001971,
+    "kind": "complete_pricing_bound",
+    "lb": 545.52,
+    "ub": 560.1383032977889
+  },
+  {
+    "seconds": 27.432544200040866,
+    "kind": "cg_finished",
+    "lb": 545.52,
+    "ub": 560.1383032977889
+  }
+]

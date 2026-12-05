@@ -1,0 +1,16 @@
+{
+  "case": "n20_s1103",
+  "input": "RFS\\dlb2026_20261120\\inputs\\n20_s1103.json",
+  "method": "eooa",
+  "seed": 29,
+  "budget": 60,
+  "outer_elapsed": 56.15215189999435,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 593.13,
+  "initial": 584.53,
+  "population_profit": 584.53,
+  "evaluations": 289,
+  "requests": 376,
+  "raw_sha256": "3c9db0fd3e3724a0186ad31eed7e3fd35ce7077f82fd323a3b06ab83c7a5dbe1"
+}

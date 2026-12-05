@@ -1,0 +1,16 @@
+{
+  "case": "n20_s2203",
+  "input": "sub\\exp\\fig8_2026_papers_20261128\\inputs\\n20_s2203.json",
+  "method": "rv",
+  "seed": 43,
+  "budget": 60,
+  "outer_elapsed": 48.5314306000073,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 630.29,
+  "initial": 515.8400000000001,
+  "population_profit": null,
+  "evaluations": null,
+  "requests": null,
+  "raw_sha256": "c7e2e0958aa976837a49e51eb2da25be5be541481e1c80a9e00ae9351987fb84"
+}

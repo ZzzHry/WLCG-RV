@@ -1,0 +1,26 @@
+{
+  "sphere": {
+    "original": {
+      "nonfinite_candidates": 0,
+      "warnings": 0,
+      "best": 0.5424870371515074
+    },
+    "safe": {
+      "nonfinite_candidates": 0,
+      "warnings": 0,
+      "best": 0.5424870371515074
+    }
+  },
+  "flat": {
+    "original": {
+      "nonfinite_candidates": 33,
+      "warnings": 40,
+      "best": 1.0
+    },
+    "safe": {
+      "nonfinite_candidates": 0,
+      "warnings": 0,
+      "best": 1.0
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ardo_sphere": {
+    "evaluations": 210,
+    "initial_best": 2.5533658272626285,
+    "observed_best": 1.1549676283544599,
+    "returned_best": 1.1549676283544599
+  },
+  "ardo_flat": {
+    "evaluations": 210,
+    "initial_best": 1.0,
+    "observed_best": 1.0,
+    "returned_best": 1.0
+  },
+  "zoa_sphere": {
+    "evaluations": 300,
+    "initial_best": 2.1307794622555694,
+    "observed_best": 1.2825960927283038,
+    "returned_best": 1.2825960927283038
+  },
+  "zoa_flat": {
+    "evaluations": 300,
+    "initial_best": 1.0,
+    "observed_best": 1.0,
+    "returned_best": 1.0
+  },
+  "eooa_sphere": {
+    "evaluations": 610,
+    "initial_best": 2.5533658272626285,
+    "observed_best": 1.0,
+    "returned_best": 1.0
+  },
+  "eooa_flat": {
+    "evaluations": 610,
+    "initial_best": 1.0,
+    "observed_best": 1.0,
+    "returned_best": 1.0
+  },
+  "ardo_progress_injection": {
+    "exact_candidate_trace_match": true,
+    "evaluations": 110
+  },
+  "zoa_progress_injection": {
+    "exact_candidate_trace_match": true,
+    "evaluations": 160
+  },
+  "eooa_progress_injection": {
+    "exact_candidate_trace_match": true,
+    "evaluations": 310
+  }
+}

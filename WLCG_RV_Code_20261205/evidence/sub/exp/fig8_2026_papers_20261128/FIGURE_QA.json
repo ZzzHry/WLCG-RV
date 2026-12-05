@@ -1,0 +1,7 @@
+{
+  "validation_pdf_visual_review": "PASS: six inputs, both baseline columns, positive/negative cells, row labels, colorbar and annotations inspected",
+  "pilot_pdf_visual_review": "PASS: three development conditions inspected",
+  "fonts": "minimum 9 pt; all font checks passed",
+  "collision_audits": "both PDFs passed with zero warnings or failures",
+  "static_preflight": "ready; TIFF advisory retained; standalone vector PDF/SVG and 600 dpi PNG exported"
+}

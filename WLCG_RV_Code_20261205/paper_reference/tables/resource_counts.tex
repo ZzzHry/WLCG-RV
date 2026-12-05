@@ -1,0 +1,17 @@
+\begin{table*}[!t]\centering\small
+\caption{Sensitivity to Explicit Shared Resource Capacities}\label{tab:resourcecounts}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{rrrrrrr}\toprule
+$h^{\max}$ & $r^{\max}$ & WLCG profit & WLCG-RV profit & Paired gain (\%) & Mean humans used & Mean robots used\\\midrule
+8 & 11 & $753.22\pm73.41$ & $817.01\pm34.46$ & 9.08 & 8.00 & 11.00\\
+9 & 11 & $764.26\pm63.29$ & $849.62\pm48.68$ & 11.40 & 9.00 & 11.00\\
+10 & 11 & $859.58\pm87.93$ & $878.72\pm78.36$ & 2.31 & 10.00 & 11.00\\
+11 & 11 & $759.34\pm63.55$ & $873.50\pm83.03$ & 15.01 & 10.67 & 11.00\\
+12 & 11 & $793.87\pm56.07$ & $884.58\pm80.25$ & 11.54 & 11.33 & 11.00\\
+10 & 9 & $603.74\pm78.81$ & $786.80\pm68.59$ & 31.26 & 10.00 & 9.00\\
+10 & 10 & $722.15\pm97.11$ & $832.11\pm59.42$ & 15.85 & 10.00 & 10.00\\
+10 & 12 & $863.92\pm90.57$ & $882.16\pm78.24$ & 2.22 & 10.00 & 11.67\\
+10 & 13 & $869.05\pm93.10$ & $886.00\pm79.72$ & 2.09 & 10.00 & 12.00\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize All inputs have 120 tasks on four lines. Profit is mean $\pm$ sample standard deviation across seeds 1103, 1201, and 1301 under a common 60-second total allowance. Paired percentage improvements are computed within each input before averaging. The last two columns report mean actual deployment in WLCG-RV solutions across the three task seeds; each individual solution uses integer resource counts. The shared point $(10,11)$ belongs to both sweeps and is listed once.\end{minipage}
+\end{table*}

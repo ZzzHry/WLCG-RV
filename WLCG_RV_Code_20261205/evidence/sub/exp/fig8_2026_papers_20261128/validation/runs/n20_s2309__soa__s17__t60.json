@@ -1,0 +1,16 @@
+{
+  "case": "n20_s2309",
+  "input": "sub\\exp\\fig8_2026_papers_20261128\\inputs\\n20_s2309.json",
+  "method": "soa",
+  "seed": 17,
+  "budget": 60,
+  "outer_elapsed": 56.09482910000952,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 702.76,
+  "initial": 688.81,
+  "population_profit": 702.76,
+  "evaluations": 544,
+  "requests": 1007,
+  "raw_sha256": "6352f3db96e0eed88a53e88c4ea443a3ddf74da6c0252954dd8961ea132c20cc"
+}

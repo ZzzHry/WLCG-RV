@@ -1,0 +1,28 @@
+{
+  "reviewed_at_utc": "2026-11-28T10:58:33.989740+00:00",
+  "plot_source_sha256": "16cb75eb3c4953619fcd3122607121f7dfc87fc813d559811e09b0208f6c31e9",
+  "pdf_sha256": "ad0e3354bf54c8488e8e9aa2dad064b06b3ee6c45fa9aa080c4282f05feb3b11",
+  "static_preflight": {
+    "command": "validate_figure.py plot.py --backend python --json",
+    "ready": true,
+    "pass": 20,
+    "warn": 1,
+    "fail": 0,
+    "advisory": "TIFF not exported; this review package includes editable PDF/SVG and 600 dpi PNG."
+  },
+  "pdf_font_audit": "results/font_audit.json",
+  "collision_audit": "results/collision_audit.json",
+  "manual_visual_review": {
+    "performed": true,
+    "preview": "results/qa_preview.png",
+    "render_scale": 1.9,
+    "checks": [
+      "All 30 annotations agree with the rounded source CSV values.",
+      "All six inputs and all five baseline columns are present, including the negative fourth row.",
+      "Row labels, rotated column headings, footer and colorbar are readable without overlap or clipping.",
+      "The diverging color scale is symmetric about zero.",
+      "Final figure is 181.9 mm wide; all audited text is 8.5 pt."
+    ]
+  },
+  "data_audit": "results/audit.json"
+}

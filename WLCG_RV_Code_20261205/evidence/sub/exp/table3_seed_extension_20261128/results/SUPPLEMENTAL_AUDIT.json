@@ -1,0 +1,83 @@
+{
+  "initial_rows_retained": 150,
+  "supplemental_rows": 12,
+  "initial_late_rows": [
+    {
+      "case": "n30_s1607_d+2",
+      "task_seed": "1607",
+      "tasks": "120",
+      "delta": "2",
+      "method": "joint",
+      "batch": "new",
+      "status": "late",
+      "profit": "1021.0899999999999",
+      "upper_bound": "1079.7435687387797",
+      "proven": "False",
+      "elapsed": "30.0840311999782",
+      "timely": "False",
+      "first_feasible_seconds": "3.2707059000385925",
+      "first_feasible_profit": "874.9600000000003",
+      "gain_after_first_feasible": "146.12999999999965",
+      "dp_callbacks": "9",
+      "joint_calls": "4",
+      "saved_pool_optimum": "1021.0899999999999",
+      "pool_check": "complete_enumeration",
+      "input_sha256": "b5fdfa581c0533333fe7acd4aee37499632fdd5e4b73ca12300d390c8d97f7b6",
+      "raw_sha256": "55ad9a0532bea21243fc0208ade8cf0dfd5849e1496045c52ed01e47e65fb6cb",
+      "raw_file": "sub/exp/table3_seed_extension_20261128/runs/n30_s1607_d+2__joint/result.json.zlib",
+      "task_data_sha256": "2f294d48c974623048ca2fe6e6e73cfe254e1dc544348d0f1046411d2c88a3af"
+    },
+    {
+      "case": "n30_s1709_d+0",
+      "task_seed": "1709",
+      "tasks": "120",
+      "delta": "0",
+      "method": "joint",
+      "batch": "new",
+      "status": "late",
+      "profit": "805.8399999999999",
+      "upper_bound": "885.0479256021629",
+      "proven": "False",
+      "elapsed": "30.106128600018565",
+      "timely": "False",
+      "first_feasible_seconds": "3.3111854000017047",
+      "first_feasible_profit": "660.9599999999999",
+      "gain_after_first_feasible": "144.88",
+      "dp_callbacks": "11",
+      "joint_calls": "4",
+      "saved_pool_optimum": "805.8400000000001",
+      "pool_check": "complete_enumeration",
+      "input_sha256": "d7a73b20a67b44004d011be387dac822bf80a018f3197b0e242ace046608317f",
+      "raw_sha256": "a882ea99f8ff2ed93abb43cc99c289b58c078d24c8f8fdbbecd22b28ea8318b7",
+      "raw_file": "sub/exp/table3_seed_extension_20261128/runs/n30_s1709_d+0__joint/result.json.zlib",
+      "task_data_sha256": "cb3e91d7e768098b449a09da4991c5ec0be892143d3a88a730d7bdf546606702"
+    }
+  ],
+  "followup_substitutions": [
+    {
+      "case": "n30_s1607_d+2",
+      "task_seed": 1607,
+      "tasks": 120,
+      "delta": 2,
+      "source": "supplemental_block_1",
+      "all_valid": true,
+      "cg": 972.8399999999999,
+      "dp": 1025.99,
+      "joint": 1025.69
+    },
+    {
+      "case": "n30_s1709_d+0",
+      "task_seed": 1709,
+      "tasks": 120,
+      "delta": 0,
+      "source": "supplemental_block_1",
+      "all_valid": true,
+      "cg": 799.55,
+      "dp": 801.7199999999999,
+      "joint": 815.24
+    }
+  ],
+  "rule": "First complete on-time block; no profit-based selection; initial results remain primary and unmodified.",
+  "budget_verified_tables_complete": true,
+  "paper_unchanged": true
+}

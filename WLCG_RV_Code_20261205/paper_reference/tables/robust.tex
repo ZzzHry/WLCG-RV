@@ -1,0 +1,10 @@
+\begin{table*}[!t]
+\caption{Resource-Constrained Six-Line Cases Under the 180-Second Protocol}\label{tab:robust}\centering\small
+\begin{tabular}{llrrrrrrl}\toprule
+Instance $N/L$/seed & $h^{\max}/r^{\max}$ & \multicolumn{3}{c}{Compact CPLEX} & \multicolumn{4}{c}{Whole-line certification}\\\cmidrule(lr){3-5}\cmidrule(lr){6-9}& & LB & UB & Time (s) & LB & UB & Time (s) & Proven\\\midrule
+120/6/32 & 10/9 & 911.91 & 1010.76 & 175.59 & 927.46 & 927.46 & 30.73 & Yes\\
+120/6/33 & 9/10 & 955.90 & 1069.88 & 175.56 & 971.93 & 971.93 & 61.51 & Yes\\
+120/6/34 & 10/10 & 980.67 & 1101.05 & 175.55 & 1009.98 & 1009.98 & 144.55 & Yes\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize The 120-task inputs use 80\% of calibrated independent resource use, rounded upward. Compact CPLEX remains unproven on all three inputs.\end{minipage}
+\end{table*}

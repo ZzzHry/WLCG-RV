@@ -1,0 +1,10 @@
+{
+  "pdf": "sub\\exp\\fig8_seed_search_20261128\\results\\all_heatmap.pdf",
+  "auditable": true,
+  "minimum_required_pt": 8.0,
+  "minimum_found_pt": 8.5,
+  "text_run_count": 59,
+  "below_minimum_count": 0,
+  "below_minimum": [],
+  "warnings": []
+}

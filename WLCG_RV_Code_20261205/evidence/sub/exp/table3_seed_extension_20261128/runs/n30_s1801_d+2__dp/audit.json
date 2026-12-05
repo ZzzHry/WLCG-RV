@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "base": {
+    "status": "PASS",
+    "scope": "data_dual_arithmetic_and_native_status_only",
+    "columns": 15,
+    "pricing_checked": 16,
+    "independent_full_models": {},
+    "line_pattern_counts": null,
+    "rfs_checks": {
+      "profile_queries": 0,
+      "derived_pricing": 0,
+      "native_pricing": 12
+    },
+    "proof_refreshes": 0
+  },
+  "valid_integer_guided_witnesses": true,
+  "upper_bound_source": "unchanged audited CG bound"
+}

@@ -1,0 +1,16 @@
+{
+  "case": "n40_s2411",
+  "input": "sub\\exp\\fig8_seed_search_20261128\\inputs\\n40_s2411.json",
+  "method": "zoa",
+  "seed": 43,
+  "budget": 120,
+  "outer_elapsed": 116.31256580003537,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1291.9,
+  "initial": 1233.82,
+  "population_profit": 1281.13,
+  "evaluations": 143,
+  "requests": 283,
+  "raw_sha256": "841c882a84fa3d51df75adc9be646343d21e558575b6e9bc6e928c77c399bbe6"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "scope": "native_bound_and_independent_IP",
+  "economic_records": 30,
+  "run": "tasks600_lines30_conflict_seed32__balanced_bound",
+  "replay_wall_seconds": 69.16420050000306
+}

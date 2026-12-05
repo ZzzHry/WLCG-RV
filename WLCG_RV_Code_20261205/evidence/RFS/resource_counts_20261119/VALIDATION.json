@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "runs": 54,
+  "all_timely": true,
+  "all_original_audits": true,
+  "resource_use_verified": true,
+  "controlled_input_pairing": "PASS",
+  "core_snapshot_hashes": "PASS",
+  "visual_review": "PASS",
+  "all_prespecified_points_included": true
+}

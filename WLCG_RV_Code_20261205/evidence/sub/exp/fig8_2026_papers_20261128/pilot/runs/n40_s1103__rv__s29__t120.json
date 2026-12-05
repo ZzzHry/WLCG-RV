@@ -1,0 +1,16 @@
+{
+  "case": "n40_s1103",
+  "input": "RFS\\dlb2026_20261120\\inputs\\n40_s1103.json",
+  "method": "rv",
+  "seed": 29,
+  "budget": 120,
+  "outer_elapsed": 117.29479849999188,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1332.7799999999997,
+  "initial": 911.93,
+  "population_profit": null,
+  "evaluations": null,
+  "requests": null,
+  "raw_sha256": "53b450e84ea5c6651f9cfc7e49a41949a25997807e2a7a34107ab75b66a7d0a4"
+}

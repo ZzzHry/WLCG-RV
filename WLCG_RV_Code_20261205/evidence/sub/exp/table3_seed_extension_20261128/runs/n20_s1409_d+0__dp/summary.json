@@ -1,0 +1,13 @@
+{
+  "method": "dp",
+  "lb": 611.64,
+  "ub": 659.8633382154068,
+  "gap_percent": 7.8842682321965185,
+  "proven": false,
+  "cg_lb": 611.64,
+  "joint_calls": 0,
+  "joint_gain": 0,
+  "dp_updates": 15,
+  "rounds": 4,
+  "worker_seconds": 27.546413899981417
+}

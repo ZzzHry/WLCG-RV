@@ -1,0 +1,10 @@
+{
+  "pdf": "sub\\exp\\fig8_five_20261128\\results\\heatmap_five.pdf",
+  "auditable": true,
+  "minimum_required_pt": 8.0,
+  "minimum_found_pt": 8.5,
+  "text_run_count": 52,
+  "below_minimum_count": 0,
+  "below_minimum": [],
+  "warnings": []
+}

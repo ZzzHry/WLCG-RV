@@ -1,0 +1,849 @@
+{
+  "solver": {
+    "backend": "cplex_py",
+    "role": "preflight_feasibility",
+    "status": "optimal",
+    "native_status": 101,
+    "native_status_text": "integer optimal solution",
+    "optimal": true,
+    "has_incumbent": true,
+    "objective": 0.0,
+    "best_bound": 0.0,
+    "relative_gap": 0.0,
+    "native_relative_gap": 0.0,
+    "solver_time": 0.08504839999659453,
+    "translation_time": 0.049955900001805276,
+    "effective_time_limit": 3.8110935000004247,
+    "relative_gap_requested": 0,
+    "options": {
+      "name": "cplex_py",
+      "overrides": {},
+      "threads": 1,
+      "seed": 11,
+      "primal_tolerance": 1e-08,
+      "dual_tolerance": 1e-08,
+      "mip_integrality_tolerance": 1e-07,
+      "time_limit": null,
+      "role_limits": {},
+      "log_dir": null,
+      "deadline": 103400.3410599
+    },
+    "wall_time": 0.1910321000032127,
+    "log_path": null
+  },
+  "witness": {
+    "objective": 621.9699999999999,
+    "stations": [
+      {
+        "line": "L1",
+        "station": 1,
+        "assignments": [
+          [
+            "12",
+            "J"
+          ],
+          [
+            "14",
+            "R"
+          ],
+          [
+            "16",
+            "J"
+          ],
+          [
+            "21",
+            "J"
+          ],
+          [
+            "27",
+            "J"
+          ],
+          [
+            "3",
+            "H"
+          ],
+          [
+            "7",
+            "J"
+          ],
+          [
+            "8",
+            "J"
+          ]
+        ],
+        "active": 1,
+        "human": 1,
+        "robot": 1,
+        "duration": 19.0,
+        "fatigue": 0.7737216320611074,
+        "recovery": 19.0,
+        "profit": 37.589999999999996
+      },
+      {
+        "line": "L1",
+        "station": 2,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L1",
+        "station": 3,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L1",
+        "station": 4,
+        "assignments": [
+          [
+            "15",
+            "H"
+          ],
+          [
+            "17",
+            "J"
+          ],
+          [
+            "18",
+            "R"
+          ],
+          [
+            "20",
+            "J"
+          ],
+          [
+            "23",
+            "R"
+          ],
+          [
+            "24",
+            "R"
+          ],
+          [
+            "25",
+            "J"
+          ],
+          [
+            "9",
+            "J"
+          ]
+        ],
+        "active": 1,
+        "human": 1,
+        "robot": 1,
+        "duration": 19.0,
+        "fatigue": 0.845157118142275,
+        "recovery": 18.0,
+        "profit": 11.699999999999996
+      },
+      {
+        "line": "L1",
+        "station": 5,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L1",
+        "station": 6,
+        "assignments": [
+          [
+            "1",
+            "R"
+          ],
+          [
+            "10",
+            "R"
+          ],
+          [
+            "13",
+            "R"
+          ],
+          [
+            "2",
+            "R"
+          ],
+          [
+            "4",
+            "R"
+          ],
+          [
+            "5",
+            "R"
+          ],
+          [
+            "6",
+            "R"
+          ]
+        ],
+        "active": 1,
+        "human": 0,
+        "robot": 1,
+        "duration": 19.0,
+        "fatigue": 0.0,
+        "recovery": 22.0,
+        "profit": 62.530000000000015
+      },
+      {
+        "line": "L1",
+        "station": 7,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L1",
+        "station": 8,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L2",
+        "station": 1,
+        "assignments": [
+          [
+            "43",
+            "J"
+          ],
+          [
+            "46",
+            "H"
+          ],
+          [
+            "47",
+            "J"
+          ],
+          [
+            "48",
+            "J"
+          ],
+          [
+            "51",
+            "R"
+          ],
+          [
+            "53",
+            "J"
+          ],
+          [
+            "54",
+            "J"
+          ],
+          [
+            "56",
+            "H"
+          ],
+          [
+            "59",
+            "J"
+          ]
+        ],
+        "active": 1,
+        "human": 1,
+        "robot": 1,
+        "duration": 20.0,
+        "fatigue": 0.7970291313575121,
+        "recovery": 20.0,
+        "profit": 27.08
+      },
+      {
+        "line": "L2",
+        "station": 2,
+        "assignments": [
+          [
+            "42",
+            "J"
+          ],
+          [
+            "49",
+            "J"
+          ],
+          [
+            "52",
+            "J"
+          ],
+          [
+            "55",
+            "H"
+          ],
+          [
+            "58",
+            "J"
+          ],
+          [
+            "61",
+            "J"
+          ],
+          [
+            "62",
+            "J"
+          ],
+          [
+            "63",
+            "J"
+          ]
+        ],
+        "active": 1,
+        "human": 1,
+        "robot": 1,
+        "duration": 16.0,
+        "fatigue": 0.8919955818227201,
+        "recovery": 20.0,
+        "profit": 39.43999999999999
+      },
+      {
+        "line": "L2",
+        "station": 3,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L2",
+        "station": 4,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L2",
+        "station": 5,
+        "assignments": [
+          [
+            "41",
+            "J"
+          ],
+          [
+            "44",
+            "J"
+          ],
+          [
+            "45",
+            "J"
+          ],
+          [
+            "50",
+            "R"
+          ],
+          [
+            "60",
+            "J"
+          ],
+          [
+            "64",
+            "J"
+          ],
+          [
+            "66",
+            "J"
+          ],
+          [
+            "67",
+            "J"
+          ],
+          [
+            "68",
+            "R"
+          ],
+          [
+            "69",
+            "J"
+          ]
+        ],
+        "active": 1,
+        "human": 1,
+        "robot": 1,
+        "duration": 19.0,
+        "fatigue": 0.8328507820297038,
+        "recovery": 25.0,
+        "profit": 56.78
+      },
+      {
+        "line": "L2",
+        "station": 6,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L2",
+        "station": 7,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L2",
+        "station": 8,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L3",
+        "station": 1,
+        "assignments": [
+          [
+            "101",
+            "J"
+          ],
+          [
+            "103",
+            "H"
+          ],
+          [
+            "85",
+            "J"
+          ],
+          [
+            "89",
+            "J"
+          ],
+          [
+            "91",
+            "J"
+          ],
+          [
+            "95",
+            "R"
+          ],
+          [
+            "98",
+            "J"
+          ]
+        ],
+        "active": 1,
+        "human": 1,
+        "robot": 1,
+        "duration": 20.0,
+        "fatigue": 0.8314466246641068,
+        "recovery": 16.0,
+        "profit": 41.709999999999994
+      },
+      {
+        "line": "L3",
+        "station": 2,
+        "assignments": [
+          [
+            "100",
+            "J"
+          ],
+          [
+            "105",
+            "R"
+          ],
+          [
+            "82",
+            "J"
+          ],
+          [
+            "87",
+            "R"
+          ],
+          [
+            "93",
+            "J"
+          ],
+          [
+            "94",
+            "R"
+          ],
+          [
+            "96",
+            "H"
+          ],
+          [
+            "99",
+            "J"
+          ]
+        ],
+        "active": 1,
+        "human": 1,
+        "robot": 1,
+        "duration": 20.0,
+        "fatigue": 0.8501552434890788,
+        "recovery": 23.0,
+        "profit": 72.39
+      },
+      {
+        "line": "L3",
+        "station": 3,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L3",
+        "station": 4,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L3",
+        "station": 5,
+        "assignments": [
+          [
+            "102",
+            "R"
+          ],
+          [
+            "104",
+            "R"
+          ],
+          [
+            "109",
+            "R"
+          ],
+          [
+            "97",
+            "R"
+          ]
+        ],
+        "active": 1,
+        "human": 0,
+        "robot": 1,
+        "duration": 12.0,
+        "fatigue": 0.0,
+        "recovery": 10.0,
+        "profit": 27.56000000000001
+      },
+      {
+        "line": "L3",
+        "station": 6,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L3",
+        "station": 7,
+        "assignments": [
+          [
+            "106",
+            "J"
+          ],
+          [
+            "107",
+            "J"
+          ],
+          [
+            "108",
+            "J"
+          ],
+          [
+            "81",
+            "J"
+          ],
+          [
+            "83",
+            "J"
+          ],
+          [
+            "84",
+            "J"
+          ],
+          [
+            "86",
+            "J"
+          ],
+          [
+            "92",
+            "J"
+          ]
+        ],
+        "active": 1,
+        "human": 1,
+        "robot": 1,
+        "duration": 19.0,
+        "fatigue": 0.7695667003107413,
+        "recovery": 15.0,
+        "profit": 49.52000000000001
+      },
+      {
+        "line": "L3",
+        "station": 8,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L4",
+        "station": 1,
+        "assignments": [
+          [
+            "121",
+            "R"
+          ],
+          [
+            "124",
+            "J"
+          ],
+          [
+            "125",
+            "J"
+          ],
+          [
+            "127",
+            "J"
+          ],
+          [
+            "130",
+            "J"
+          ],
+          [
+            "135",
+            "J"
+          ],
+          [
+            "137",
+            "H"
+          ],
+          [
+            "138",
+            "J"
+          ],
+          [
+            "143",
+            "J"
+          ]
+        ],
+        "active": 1,
+        "human": 1,
+        "robot": 1,
+        "duration": 20.0,
+        "fatigue": 0.8495141264016648,
+        "recovery": 26.0,
+        "profit": 93.92999999999999
+      },
+      {
+        "line": "L4",
+        "station": 2,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L4",
+        "station": 3,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L4",
+        "station": 4,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L4",
+        "station": 5,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L4",
+        "station": 6,
+        "assignments": [
+          [
+            "123",
+            "J"
+          ],
+          [
+            "126",
+            "J"
+          ],
+          [
+            "132",
+            "R"
+          ],
+          [
+            "136",
+            "J"
+          ],
+          [
+            "142",
+            "J"
+          ],
+          [
+            "144",
+            "J"
+          ],
+          [
+            "146",
+            "J"
+          ],
+          [
+            "147",
+            "J"
+          ],
+          [
+            "150",
+            "J"
+          ]
+        ],
+        "active": 1,
+        "human": 1,
+        "robot": 1,
+        "duration": 20.0,
+        "fatigue": 0.8495784927211243,
+        "recovery": 22.0,
+        "profit": 56.45000000000002
+      },
+      {
+        "line": "L4",
+        "station": 7,
+        "assignments": [],
+        "active": 0,
+        "human": 0,
+        "robot": 0,
+        "duration": 0.0,
+        "fatigue": 0.0,
+        "recovery": 0.0,
+        "profit": 0.0
+      },
+      {
+        "line": "L4",
+        "station": 8,
+        "assignments": [
+          [
+            "122",
+            "R"
+          ],
+          [
+            "131",
+            "R"
+          ],
+          [
+            "133",
+            "R"
+          ],
+          [
+            "140",
+            "R"
+          ],
+          [
+            "148",
+            "R"
+          ],
+          [
+            "149",
+            "R"
+          ]
+        ],
+        "active": 1,
+        "human": 0,
+        "robot": 1,
+        "duration": 20.0,
+        "fatigue": 0.0,
+        "recovery": 15.0,
+        "profit": 45.290000000000006
+      }
+    ],
+    "resources_used": {
+      "humans": 10,
+      "robots": 13
+    },
+    "data_level_validated": true,
+    "compact_constraints_validated": true,
+    "branch_restrictions_validated": true
+  },
+  "seconds": 0.6162515999894822,
+  "rule": "all cases retained, no witness or MIP start supplied to comparison workers"
+}

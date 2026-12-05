@@ -1,0 +1,50 @@
+[
+  {
+    "source": "sub/stage12/evidence/formal600/tasks080_lines04_conflict_candidate_seed32__balanced_bound/result.json.zlib",
+    "sha256": "957e66727ff532358872570dc7d8df5a690c4e67e22c666c1592284fe1fefcf5",
+    "tasks": 80,
+    "seed": 32,
+    "profit": 583.64,
+    "proof_seconds": 19.059498399990844
+  },
+  {
+    "source": "sub/stage12/evidence/formal600/tasks080_lines04_conflict_candidate_seed33__balanced_bound/result.json.zlib",
+    "sha256": "864fb44c3ced140cf056991dbe8e5ccb9072e4c8e5f066db46a3c4e7f283a7b8",
+    "tasks": 80,
+    "seed": 33,
+    "profit": 675.21,
+    "proof_seconds": 24.295838399993954
+  },
+  {
+    "source": "sub/stage12/evidence/formal600/tasks080_lines04_conflict_candidate_seed34__balanced_bound/result.json.zlib",
+    "sha256": "b5ddfe2a2af203145bda8c8b5ff87bb640e83fca4e9de1f56b847c751ca3d1e1",
+    "tasks": 80,
+    "seed": 34,
+    "profit": 667.6400000000001,
+    "proof_seconds": 68.36901789999683
+  },
+  {
+    "source": "sub/stage12/evidence/formal600/tasks120_lines06_conflict_candidate_seed32__balanced_bound/result.json.zlib",
+    "sha256": "c1328ae7d7e6184702dc6d98dba2a224b25cee7e3135745ce9abeb56924381d4",
+    "tasks": 120,
+    "seed": 32,
+    "profit": 963.44,
+    "proof_seconds": 36.121209899982205
+  },
+  {
+    "source": "sub/stage12/evidence/formal600/tasks120_lines06_conflict_candidate_seed33__balanced_bound/result.json.zlib",
+    "sha256": "5bbca1a51a4dad686a9f5302becdb7f9c47ab5590cf2e42cea6b5b793ee18241",
+    "tasks": 120,
+    "seed": 33,
+    "profit": 1012.1899999999999,
+    "proof_seconds": 105.06819220000762
+  },
+  {
+    "source": "sub/stage12/evidence/formal600/tasks120_lines06_conflict_candidate_seed34__balanced_bound/result.json.zlib",
+    "sha256": "99913964c0f8bf3009dbf8241358b4deab16156e97707f7f76653f2a378dba52",
+    "tasks": 120,
+    "seed": 34,
+    "profit": 1041.2099999999998,
+    "proof_seconds": 182.2076795999892
+  }
+]

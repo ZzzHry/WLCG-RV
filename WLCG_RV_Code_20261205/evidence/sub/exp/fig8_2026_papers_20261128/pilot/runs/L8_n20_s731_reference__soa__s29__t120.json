@@ -1,0 +1,16 @@
+{
+  "case": "L8_n20_s731_reference",
+  "input": "sub\\exp\\fig8_2026_papers_20261128\\inputs\\L8_n20_s731_reference.json",
+  "method": "soa",
+  "seed": 29,
+  "budget": 120,
+  "outer_elapsed": 116.26143400001456,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1299.2000000000003,
+  "initial": 1262.1100000000001,
+  "population_profit": 1281.2699999999998,
+  "evaluations": 294,
+  "requests": 385,
+  "raw_sha256": "b9f27f253e5e4f6dbef9100fc762ed9d6839162bf88a7a66edd91a33969bd4f8"
+}

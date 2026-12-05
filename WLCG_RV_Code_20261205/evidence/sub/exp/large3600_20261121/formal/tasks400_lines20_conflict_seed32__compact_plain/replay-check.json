@@ -1,0 +1,6 @@
+{
+  "run": "tasks400_lines20_conflict_seed32__compact_plain",
+  "status": "PASS",
+  "scope": "compact_native_status_and_original_witness",
+  "replay_wall_seconds": 0.6874684000067646
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "seconds": 2.412220999998681,
+    "kind": "initial_economic_bound",
+    "lb": null,
+    "ub": 876.7515490449897
+  },
+  {
+    "seconds": 2.5211587000012514,
+    "kind": "verified_integer",
+    "lb": 828.75,
+    "ub": 876.7515490449897
+  },
+  {
+    "seconds": 27.453096400000504,
+    "kind": "complete_pricing_bound",
+    "lb": 828.75,
+    "ub": 853.5547027863563
+  },
+  {
+    "seconds": 27.453152200003387,
+    "kind": "cg_finished",
+    "lb": 828.75,
+    "ub": 853.5547027863563
+  }
+]

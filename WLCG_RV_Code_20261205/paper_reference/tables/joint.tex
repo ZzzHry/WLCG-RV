@@ -1,0 +1,13 @@
+\begin{table*}[!t]\centering\small
+\caption{Integer Profit and Resource Sensitivity Under a 30-Second Allowance With Timing Follow-Up}\label{tab:joint}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{llrrrr}\toprule
+Tasks & Capacity condition & WLCG & WLCG-DP & WLCG-RV & Paired gain (\%)\\\midrule
+80 & Reference & $587.74\pm64.18$ & $590.69\pm67.18$ & $592.13\pm68.24$ & 0.69\\
+120 & Reference & $793.36\pm74.23$ & $848.07\pm96.87$ & $887.97\pm72.39$ & 12.21\\
+160 & Reference & $1029.68\pm81.88$ & $1110.53\pm112.42$ & $1221.94\pm105.62$ & 18.89\\
+120 & Tighter & $643.29\pm140.39$ & $698.84\pm142.68$ & $793.61\pm82.57$ & 26.12\\
+120 & Looser & $908.13\pm63.63$ & $917.74\pm70.37$ & $932.55\pm79.05$ & 2.68\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize Profit is mean $\pm$ sample standard deviation across ten task seeds per condition, using the timing follow-up described in the evaluation protocol. The final column averages $100(z_{\mathrm{RV}}-z_{\mathrm{WLCG}})/|z_{\mathrm{WLCG}}|$ computed separately on each matched input. All cases have four lines. Tighter and looser conditions change both shared capacities by $-2$ and $+2$, respectively, while preserving the 120-task data.\end{minipage}
+\end{table*}

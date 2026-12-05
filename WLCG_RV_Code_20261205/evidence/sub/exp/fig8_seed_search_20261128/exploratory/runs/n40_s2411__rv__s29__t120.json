@@ -1,0 +1,16 @@
+{
+  "case": "n40_s2411",
+  "input": "sub\\exp\\fig8_seed_search_20261128\\inputs\\n40_s2411.json",
+  "method": "rv",
+  "seed": 29,
+  "budget": 120,
+  "outer_elapsed": 101.21647919999668,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1300.12,
+  "initial": 1091.8000000000002,
+  "population_profit": null,
+  "evaluations": null,
+  "requests": null,
+  "raw_sha256": "561fc362b57baf09994f58dca1f7fa768571a49170764f34c348b372c3172c1b"
+}

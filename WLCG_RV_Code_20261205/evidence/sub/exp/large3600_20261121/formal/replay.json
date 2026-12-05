@@ -1,0 +1,35 @@
+{
+  "status": "FAIL",
+  "results": [
+    {
+      "run": "tasks200_lines10_conflict_seed32__compact_plain",
+      "status": "PASS",
+      "scope": "compact_native_status_and_original_witness",
+      "replay_wall_seconds": 1.2268018000031589
+    },
+    {
+      "status": "PASS",
+      "scope": "native_bound_and_independent_IP",
+      "economic_records": 10,
+      "run": "tasks200_lines10_conflict_seed32__balanced_bound",
+      "replay_wall_seconds": 0.8077061999938451
+    },
+    {
+      "status": "PASS",
+      "scope": "native_bound_and_independent_IP",
+      "economic_records": 20,
+      "run": "tasks400_lines20_conflict_seed32__balanced_bound",
+      "replay_wall_seconds": 0.9829307000036351
+    },
+    {
+      "run": "tasks400_lines20_conflict_seed32__compact_plain",
+      "status": "PASS",
+      "scope": "compact_native_status_and_original_witness",
+      "replay_wall_seconds": 0.6874684000067646
+    },
+    {
+      "run": "tasks600_lines30_conflict_seed32__compact_plain",
+      "status": "FAIL"
+    }
+  ]
+}

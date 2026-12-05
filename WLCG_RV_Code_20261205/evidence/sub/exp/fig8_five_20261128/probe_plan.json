@@ -1,0 +1,23 @@
+{
+  "stage": "probe",
+  "schedule": [
+    {
+      "input": "RFS/dlb2026_20261120/inputs/n20_s1103.json",
+      "method": "eooa",
+      "seed": 29,
+      "budget": 60
+    },
+    {
+      "input": "RFS/dlb2026_20261120/inputs/n20_s1103.json",
+      "method": "ardo",
+      "seed": 29,
+      "budget": 60
+    },
+    {
+      "input": "RFS/dlb2026_20261120/inputs/n20_s1103.json",
+      "method": "zoa",
+      "seed": 29,
+      "budget": 60
+    }
+  ]
+}

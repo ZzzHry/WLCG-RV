@@ -1,0 +1,10 @@
+{
+  "runs": 45,
+  "original_constraint_audits": "PASS",
+  "all_within_budget": true,
+  "core_snapshot_hashes": "PASS",
+  "figures": 6,
+  "source_check": "PASS",
+  "visual_qa": "PASS",
+  "manuscript_modified": false
+}

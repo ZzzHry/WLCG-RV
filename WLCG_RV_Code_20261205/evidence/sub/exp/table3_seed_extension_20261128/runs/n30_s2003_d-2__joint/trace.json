@@ -1,0 +1,98 @@
+[
+  {
+    "seconds": 2.4511691000079736,
+    "kind": "initial_economic_bound",
+    "lb": null,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 2.7489867000258528,
+    "kind": "verified_integer",
+    "lb": 612.1799999999998,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 2.9634226000052877,
+    "kind": "verified_integer",
+    "lb": 632.51,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 3.1446271000313573,
+    "kind": "complete_pricing_bound",
+    "lb": 632.51,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 10.771835900028236,
+    "kind": "verified_integer",
+    "lb": 646.01,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 17.868509499996435,
+    "kind": "verified_integer",
+    "lb": 649.66,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 17.868554599990603,
+    "kind": "complete_pricing_bound",
+    "lb": 649.66,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 18.45054789999267,
+    "kind": "verified_integer",
+    "lb": 736.6299999999999,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 18.88213739998173,
+    "kind": "verified_integer",
+    "lb": 800.74,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 19.202732200035825,
+    "kind": "verified_integer",
+    "lb": 812.51,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 19.20283580000978,
+    "kind": "cg_finished",
+    "lb": 812.51,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 19.32381929998519,
+    "kind": "final_pool_dp",
+    "lb": 812.51,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 21.671315799991135,
+    "kind": "integer_guided_recovery",
+    "lb": 824.5,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 23.945333099982236,
+    "kind": "integer_guided_recovery",
+    "lb": 828.1,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 26.071282299992163,
+    "kind": "integer_guided_recovery",
+    "lb": 841.6,
+    "ub": 1005.8910202721897
+  },
+  {
+    "seconds": 27.917719800025225,
+    "kind": "integer_guided_recovery",
+    "lb": 847.6500000000001,
+    "ub": 1005.8910202721897
+  }
+]

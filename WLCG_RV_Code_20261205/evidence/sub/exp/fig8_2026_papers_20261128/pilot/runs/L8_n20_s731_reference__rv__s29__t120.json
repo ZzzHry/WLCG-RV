@@ -1,0 +1,16 @@
+{
+  "case": "L8_n20_s731_reference",
+  "input": "sub\\exp\\fig8_2026_papers_20261128\\inputs\\L8_n20_s731_reference.json",
+  "method": "rv",
+  "seed": 29,
+  "budget": 120,
+  "outer_elapsed": 88.92651429999387,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1358.52,
+  "initial": 1234.7200000000003,
+  "population_profit": null,
+  "evaluations": null,
+  "requests": null,
+  "raw_sha256": "94c1ddb5d3097e38580164568587fef1e7a8183a7d81e4b3aecd0612f605066f"
+}

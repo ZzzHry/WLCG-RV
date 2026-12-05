@@ -1,0 +1,59 @@
+{
+  "stage": "pilot",
+  "schedule": [
+    {
+      "input": "RFS/dlb2026_20261120/inputs/n20_s1103.json",
+      "method": "rv",
+      "seed": 29,
+      "budget": 60
+    },
+    {
+      "input": "RFS/dlb2026_20261120/inputs/n20_s1103.json",
+      "method": "soa",
+      "seed": 29,
+      "budget": 60
+    },
+    {
+      "input": "RFS/dlb2026_20261120/inputs/n20_s1103.json",
+      "method": "dmshoa",
+      "seed": 29,
+      "budget": 60
+    },
+    {
+      "input": "RFS/dlb2026_20261120/inputs/n40_s1103.json",
+      "method": "soa",
+      "seed": 29,
+      "budget": 120
+    },
+    {
+      "input": "RFS/dlb2026_20261120/inputs/n40_s1103.json",
+      "method": "dmshoa",
+      "seed": 29,
+      "budget": 120
+    },
+    {
+      "input": "RFS/dlb2026_20261120/inputs/n40_s1103.json",
+      "method": "rv",
+      "seed": 29,
+      "budget": 120
+    },
+    {
+      "input": "sub/exp/fig8_2026_papers_20261128/inputs/L8_n20_s731_reference.json",
+      "method": "dmshoa",
+      "seed": 29,
+      "budget": 120
+    },
+    {
+      "input": "sub/exp/fig8_2026_papers_20261128/inputs/L8_n20_s731_reference.json",
+      "method": "rv",
+      "seed": 29,
+      "budget": 120
+    },
+    {
+      "input": "sub/exp/fig8_2026_papers_20261128/inputs/L8_n20_s731_reference.json",
+      "method": "soa",
+      "seed": 29,
+      "budget": 120
+    }
+  ]
+}

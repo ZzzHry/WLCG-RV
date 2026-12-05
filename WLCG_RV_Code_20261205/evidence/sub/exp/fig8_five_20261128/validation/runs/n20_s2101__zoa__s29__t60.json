@@ -1,0 +1,16 @@
+{
+  "case": "n20_s2101",
+  "input": "sub\\exp\\fig8_2026_papers_20261128\\inputs\\n20_s2101.json",
+  "method": "zoa",
+  "seed": 29,
+  "budget": 60,
+  "outer_elapsed": 56.113345399993705,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 631.5600000000002,
+  "initial": 591.13,
+  "population_profit": 601.3900000000001,
+  "evaluations": 248,
+  "requests": 507,
+  "raw_sha256": "1d11e3c581a2e8c39dab0a93e8f53b767f6ca65c40b6bddc8fd4fb8cc1e59c0f"
+}

@@ -1,0 +1,16 @@
+{
+  "case": "n40_s2411",
+  "input": "sub\\exp\\fig8_seed_search_20261128\\inputs\\n40_s2411.json",
+  "method": "dmshoa",
+  "seed": 43,
+  "budget": 120,
+  "outer_elapsed": 116.29507259995444,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1292.8000000000004,
+  "initial": 1233.82,
+  "population_profit": 1277.5400000000002,
+  "evaluations": 147,
+  "requests": 150,
+  "raw_sha256": "0de4b54da88baf449fbec90cb9140b1f8ffcacf413d34d2c1f588f6c45b71c3a"
+}

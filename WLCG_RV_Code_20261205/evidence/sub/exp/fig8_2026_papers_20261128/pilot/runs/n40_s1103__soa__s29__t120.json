@@ -1,0 +1,16 @@
+{
+  "case": "n40_s1103",
+  "input": "RFS\\dlb2026_20261120\\inputs\\n40_s1103.json",
+  "method": "soa",
+  "seed": 29,
+  "budget": 120,
+  "outer_elapsed": 116.07939580001403,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1309.6499999999999,
+  "initial": 1188.4999999999998,
+  "population_profit": 1247.9199999999998,
+  "evaluations": 224,
+  "requests": 266,
+  "raw_sha256": "e1e465ae06b65197f0fa6b23592bc7a779829b61e373732515b480c6062e8094"
+}

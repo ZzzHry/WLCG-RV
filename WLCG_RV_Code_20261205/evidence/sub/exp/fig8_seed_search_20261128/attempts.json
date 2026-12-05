@@ -1,0 +1,26 @@
+[
+  {
+    "case": "n40_s2411",
+    "task_seed": 2411,
+    "index": 0,
+    "means": {
+      "rv": 1322.6425,
+      "soa": 1306.8966666666665,
+      "dmshoa": 1298.2233333333331,
+      "eooa": 1305.5666666666666,
+      "ardo": 1304.72,
+      "zoa": 1306.9199999999998
+    },
+    "relative_percent": {
+      "soa": 1.2048261913081673,
+      "dmshoa": 1.880968092290243,
+      "eooa": 1.307925038935838,
+      "ardo": 1.3736663805260823,
+      "zoa": 1.2030193125822608
+    },
+    "wins": 5,
+    "all_valid": true,
+    "all_baselines_improved_initial": true,
+    "qualifies": true
+  }
+]

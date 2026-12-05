@@ -1,0 +1,16 @@
+{
+  "case": "n20_s1103",
+  "input": "RFS\\dlb2026_20261120\\inputs\\n20_s1103.json",
+  "method": "ardo",
+  "seed": 29,
+  "budget": 60,
+  "outer_elapsed": 56.05416570001398,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 584.8299999999999,
+  "initial": 584.53,
+  "population_profit": 584.53,
+  "evaluations": 291,
+  "requests": 364,
+  "raw_sha256": "264cfcea1413739546de740fb06c4ee17a8ed84e5891297dc79e80ba9b4434e7"
+}

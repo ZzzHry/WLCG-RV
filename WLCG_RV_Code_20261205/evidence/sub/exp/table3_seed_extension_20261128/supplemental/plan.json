@@ -1,0 +1,12 @@
+{
+  "case_list": [
+    "n30_s1607_d+2",
+    "n30_s1709_d+0"
+  ],
+  "blocks_per_case": 2,
+  "runs": 12,
+  "policy_sha256": "efb52f8dff1c92052a8552d78d0ebb346230239d51a64ef46f26351d01214cc8",
+  "runner_sha256": "f2b9eafa7794baba89b3a8d4c4643a91cda9679b737896314c87517ed613fbd9",
+  "initial_summary_sha256": "7c409791d490c714e30f81bc41b1752bcbc4f8e42540283d721358c2ab57daa1",
+  "parent_plan_sha256": "82abb3952298ce1b7449266af832d217459d977338aa2cd1fa69603cde4d2f71"
+}

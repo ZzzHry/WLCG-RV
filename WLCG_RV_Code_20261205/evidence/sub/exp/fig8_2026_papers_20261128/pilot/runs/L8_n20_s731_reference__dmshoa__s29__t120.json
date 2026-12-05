@@ -1,0 +1,16 @@
+{
+  "case": "L8_n20_s731_reference",
+  "input": "sub\\exp\\fig8_2026_papers_20261128\\inputs\\L8_n20_s731_reference.json",
+  "method": "dmshoa",
+  "seed": 29,
+  "budget": 120,
+  "outer_elapsed": 116.96624099998735,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1314.3600000000001,
+  "initial": 1262.1100000000001,
+  "population_profit": 1290.76,
+  "evaluations": 340,
+  "requests": 343,
+  "raw_sha256": "017b5632c5db7479a02c9ed9941df539d5e9ad68ecef29c9f41aaf58a03504de"
+}

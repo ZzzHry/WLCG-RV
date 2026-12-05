@@ -1,0 +1,1749 @@
+{
+  "name": "n20_s1607_d+0",
+  "human_limit": 9,
+  "robot_limit": 7,
+  "lines": [
+    {
+      "id": "L1",
+      "cycle_time": 20,
+      "fatigue_limit": 0.6,
+      "stations": [
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        }
+      ],
+      "tasks": [
+        {
+          "id": "1",
+          "value": 12.43,
+          "weight": 2,
+          "modes": {
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.07125469308726833
+            },
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            },
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.12065446552135811
+            }
+          }
+        },
+        {
+          "id": "2",
+          "value": 13.64,
+          "weight": 1,
+          "modes": {
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.031015800803653938
+            },
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            },
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.033415807174403254
+            }
+          }
+        },
+        {
+          "id": "3",
+          "value": 18.44,
+          "weight": 1,
+          "modes": {
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.07054039646622752
+            },
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "4",
+          "value": 17.18,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            },
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.12597929848530812
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.06016160251219179
+            }
+          }
+        },
+        {
+          "id": "5",
+          "value": 14.11,
+          "weight": 1,
+          "modes": {
+            "R": {
+              "time": 5,
+              "cost": 7.5,
+              "beta": 0
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.08224225067292214
+            },
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.042749773566632586
+            }
+          }
+        },
+        {
+          "id": "6",
+          "value": 19.55,
+          "weight": 1,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            },
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.13013485512175638
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.058453084420252065
+            }
+          }
+        },
+        {
+          "id": "7",
+          "value": 14.05,
+          "weight": 1,
+          "modes": {
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.10139912881600922
+            }
+          }
+        },
+        {
+          "id": "8",
+          "value": 1.19,
+          "weight": 3,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.052802933006435376
+            },
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "9",
+          "value": 21.91,
+          "weight": 1,
+          "modes": {
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.03077945150000459
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.07894503986387877
+            }
+          }
+        },
+        {
+          "id": "10",
+          "value": 19.44,
+          "weight": 4,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.04669586426300035
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.04943953547911633
+            }
+          }
+        },
+        {
+          "id": "11",
+          "value": -0.66,
+          "weight": 2,
+          "modes": {
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.052936478038423
+            },
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.0998922687091108
+            }
+          }
+        },
+        {
+          "id": "12",
+          "value": 14.63,
+          "weight": 3,
+          "modes": {
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.03022034976807885
+            }
+          }
+        },
+        {
+          "id": "13",
+          "value": 17.81,
+          "weight": 1,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.0809911104972947
+            },
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.03578706195402633
+            }
+          }
+        },
+        {
+          "id": "14",
+          "value": 17.05,
+          "weight": 4,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.11949572872187725
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.06018373247857921
+            }
+          }
+        },
+        {
+          "id": "15",
+          "value": 12.65,
+          "weight": 3,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            },
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.13214405111203256
+            }
+          }
+        },
+        {
+          "id": "16",
+          "value": 17.66,
+          "weight": 1,
+          "modes": {
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.027889378774822875
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.09378807630635475
+            }
+          }
+        },
+        {
+          "id": "17",
+          "value": 16.26,
+          "weight": 4,
+          "modes": {
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.029085743970354214
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.11721316702339817
+            },
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "18",
+          "value": 12.07,
+          "weight": 2,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.04531428371582162
+            }
+          }
+        },
+        {
+          "id": "19",
+          "value": 15.51,
+          "weight": 1,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.03722110630299413
+            },
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "20",
+          "value": 15.05,
+          "weight": 2,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.03495023336599677
+            },
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.0641251057227371
+            }
+          }
+        }
+      ],
+      "precedence": [
+        [
+          "3",
+          "5"
+        ],
+        [
+          "4",
+          "6"
+        ],
+        [
+          "4",
+          "9"
+        ],
+        [
+          "6",
+          "9"
+        ],
+        [
+          "7",
+          "9"
+        ],
+        [
+          "10",
+          "11"
+        ],
+        [
+          "11",
+          "12"
+        ],
+        [
+          "11",
+          "14"
+        ],
+        [
+          "15",
+          "16"
+        ],
+        [
+          "17",
+          "20"
+        ]
+      ],
+      "required_tasks": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "min_recovery": 14
+    },
+    {
+      "id": "L2",
+      "cycle_time": 20,
+      "fatigue_limit": 0.6,
+      "stations": [
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        }
+      ],
+      "tasks": [
+        {
+          "id": "41",
+          "value": 20.49,
+          "weight": 1,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.04451423307593096
+            }
+          }
+        },
+        {
+          "id": "42",
+          "value": 22.87,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            },
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.027438229276907863
+            }
+          }
+        },
+        {
+          "id": "43",
+          "value": 13.23,
+          "weight": 3,
+          "modes": {
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.039037977840237166
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.09475479820596126
+            },
+            "R": {
+              "time": 5,
+              "cost": 7.5,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "44",
+          "value": 12.42,
+          "weight": 2,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.061292750541469994
+            },
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.12256175982416406
+            }
+          }
+        },
+        {
+          "id": "45",
+          "value": 1.95,
+          "weight": 4,
+          "modes": {
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.035587869050948594
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.0821577620149012
+            },
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "46",
+          "value": 22.99,
+          "weight": 3,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.04734985736610863
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.047586295016293724
+            }
+          }
+        },
+        {
+          "id": "47",
+          "value": 12.45,
+          "weight": 2,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.04690653449608936
+            },
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.04618160373664819
+            }
+          }
+        },
+        {
+          "id": "48",
+          "value": 2.33,
+          "weight": 4,
+          "modes": {
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.058646058407635995
+            },
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            },
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.09937812617166128
+            }
+          }
+        },
+        {
+          "id": "49",
+          "value": 21.16,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            },
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.19660459500361205
+            },
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.09809270873715283
+            }
+          }
+        },
+        {
+          "id": "50",
+          "value": 2.41,
+          "weight": 4,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "51",
+          "value": 18.04,
+          "weight": 4,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            },
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.028614420705143754
+            }
+          }
+        },
+        {
+          "id": "52",
+          "value": 2.73,
+          "weight": 4,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.06191885246085288
+            },
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "53",
+          "value": 12.59,
+          "weight": 2,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.043141433968014446
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.10098947126443114
+            }
+          }
+        },
+        {
+          "id": "54",
+          "value": 10.08,
+          "weight": 3,
+          "modes": {
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.097475639875272
+            },
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.2215944033358237
+            },
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "55",
+          "value": 11.88,
+          "weight": 3,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.034147922107970616
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.05544399290357548
+            }
+          }
+        },
+        {
+          "id": "56",
+          "value": 13.67,
+          "weight": 3,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.043627878773519556
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.06160806143246422
+            }
+          }
+        },
+        {
+          "id": "57",
+          "value": 19.63,
+          "weight": 3,
+          "modes": {
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.033499949071462136
+            },
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.03522959835773548
+            }
+          }
+        },
+        {
+          "id": "58",
+          "value": 19.91,
+          "weight": 3,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.05040231352527669
+            }
+          }
+        },
+        {
+          "id": "59",
+          "value": 21.49,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "60",
+          "value": 12.72,
+          "weight": 4,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            }
+          }
+        }
+      ],
+      "precedence": [
+        [
+          "41",
+          "47"
+        ],
+        [
+          "43",
+          "46"
+        ],
+        [
+          "43",
+          "49"
+        ],
+        [
+          "45",
+          "49"
+        ],
+        [
+          "46",
+          "52"
+        ],
+        [
+          "48",
+          "50"
+        ],
+        [
+          "50",
+          "52"
+        ],
+        [
+          "51",
+          "54"
+        ],
+        [
+          "54",
+          "58"
+        ],
+        [
+          "55",
+          "56"
+        ]
+      ],
+      "required_tasks": [
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "min_recovery": 21
+    },
+    {
+      "id": "L3",
+      "cycle_time": 20,
+      "fatigue_limit": 0.6,
+      "stations": [
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        }
+      ],
+      "tasks": [
+        {
+          "id": "81",
+          "value": 19.21,
+          "weight": 1,
+          "modes": {
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.03134919629688233
+            }
+          }
+        },
+        {
+          "id": "82",
+          "value": 4.02,
+          "weight": 3,
+          "modes": {
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.026745345250040367
+            },
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "83",
+          "value": 13.46,
+          "weight": 3,
+          "modes": {
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.062324666094088176
+            },
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.08159329382878883
+            }
+          }
+        },
+        {
+          "id": "84",
+          "value": 24.29,
+          "weight": 4,
+          "modes": {
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.026276406672951634
+            }
+          }
+        },
+        {
+          "id": "85",
+          "value": 14.55,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            },
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.15063134620577048
+            }
+          }
+        },
+        {
+          "id": "86",
+          "value": 16.48,
+          "weight": 3,
+          "modes": {
+            "R": {
+              "time": 5,
+              "cost": 7.5,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "87",
+          "value": 20.16,
+          "weight": 4,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            },
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.04299847511037869
+            }
+          }
+        },
+        {
+          "id": "88",
+          "value": 15.67,
+          "weight": 3,
+          "modes": {
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.1209013861313669
+            },
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.19341604047531863
+            }
+          }
+        },
+        {
+          "id": "89",
+          "value": 18.7,
+          "weight": 3,
+          "modes": {
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.114367642980016
+            },
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.18819759652643914
+            },
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "90",
+          "value": 2.7,
+          "weight": 3,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.04431702778234726
+            },
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.1194548806365406
+            },
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "91",
+          "value": 21.49,
+          "weight": 2,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.04509847341566774
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.05351690264469003
+            }
+          }
+        },
+        {
+          "id": "92",
+          "value": 20.01,
+          "weight": 1,
+          "modes": {
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.03556046264317621
+            }
+          }
+        },
+        {
+          "id": "93",
+          "value": 15.06,
+          "weight": 2,
+          "modes": {
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.05600545533137672
+            },
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "94",
+          "value": 12.52,
+          "weight": 3,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.043442992755535065
+            }
+          }
+        },
+        {
+          "id": "95",
+          "value": 13.93,
+          "weight": 1,
+          "modes": {
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            },
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.0818210133442353
+            }
+          }
+        },
+        {
+          "id": "96",
+          "value": 2.04,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "97",
+          "value": 3.56,
+          "weight": 1,
+          "modes": {
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.030377439689617734
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.09834792451300932
+            }
+          }
+        },
+        {
+          "id": "98",
+          "value": 16.08,
+          "weight": 1,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.05846913825934884
+            }
+          }
+        },
+        {
+          "id": "99",
+          "value": 20.0,
+          "weight": 1,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.04880716260642799
+            }
+          }
+        },
+        {
+          "id": "100",
+          "value": 11.99,
+          "weight": 3,
+          "modes": {
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.05852098913144005
+            }
+          }
+        }
+      ],
+      "precedence": [
+        [
+          "81",
+          "87"
+        ],
+        [
+          "84",
+          "85"
+        ],
+        [
+          "84",
+          "87"
+        ],
+        [
+          "85",
+          "86"
+        ],
+        [
+          "85",
+          "87"
+        ],
+        [
+          "86",
+          "92"
+        ],
+        [
+          "90",
+          "95"
+        ],
+        [
+          "92",
+          "94"
+        ],
+        [
+          "95",
+          "96"
+        ],
+        [
+          "96",
+          "98"
+        ],
+        [
+          "97",
+          "98"
+        ]
+      ],
+      "required_tasks": [
+        "81",
+        "82",
+        "83",
+        "84"
+      ],
+      "min_recovery": 17
+    },
+    {
+      "id": "L4",
+      "cycle_time": 20,
+      "fatigue_limit": 0.6,
+      "stations": [
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        },
+        {
+          "fixed_cost": 6,
+          "human_cost": 3,
+          "robot_cost": 4
+        }
+      ],
+      "tasks": [
+        {
+          "id": "121",
+          "value": 12.64,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            },
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.09669641921653084
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.040586036857966086
+            }
+          }
+        },
+        {
+          "id": "122",
+          "value": 23.8,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "123",
+          "value": 15.05,
+          "weight": 1,
+          "modes": {
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            },
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.10310375581907656
+            }
+          }
+        },
+        {
+          "id": "124",
+          "value": 17.66,
+          "weight": 3,
+          "modes": {
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.036433542112945846
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.08748192334080607
+            }
+          }
+        },
+        {
+          "id": "125",
+          "value": 14.91,
+          "weight": 1,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.05947153895779357
+            },
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.0997754133136914
+            }
+          }
+        },
+        {
+          "id": "126",
+          "value": 15.08,
+          "weight": 3,
+          "modes": {
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.03241508427367852
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.1086408387430024
+            },
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "127",
+          "value": 22.8,
+          "weight": 4,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.04997973947203665
+            }
+          }
+        },
+        {
+          "id": "128",
+          "value": 16.0,
+          "weight": 2,
+          "modes": {
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.05949425681646848
+            }
+          }
+        },
+        {
+          "id": "129",
+          "value": 21.66,
+          "weight": 4,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.0349009693270936
+            },
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "130",
+          "value": 21.36,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "131",
+          "value": -0.21,
+          "weight": 4,
+          "modes": {
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "132",
+          "value": 4.71,
+          "weight": 1,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.09248651424216
+            },
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.04329791469996112
+            }
+          }
+        },
+        {
+          "id": "133",
+          "value": 19.29,
+          "weight": 3,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.04812928199932217
+            },
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.21847784215144783
+            },
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "134",
+          "value": 23.87,
+          "weight": 3,
+          "modes": {
+            "J": {
+              "time": 3,
+              "cost": 6.5,
+              "beta": 0.039031386685498
+            },
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.09497251639262114
+            },
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "135",
+          "value": 14.13,
+          "weight": 4,
+          "modes": {
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.04141683861016714
+            },
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "136",
+          "value": 15.59,
+          "weight": 2,
+          "modes": {
+            "H": {
+              "time": 2,
+              "cost": 3.6,
+              "beta": 0.05297652041060487
+            },
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            },
+            "J": {
+              "time": 1,
+              "cost": 3.5,
+              "beta": 0.11755204195671626
+            }
+          }
+        },
+        {
+          "id": "137",
+          "value": 13.78,
+          "weight": 3,
+          "modes": {
+            "H": {
+              "time": 3,
+              "cost": 5.4,
+              "beta": 0.038715888519169316
+            },
+            "R": {
+              "time": 3,
+              "cost": 5.1,
+              "beta": 0
+            },
+            "J": {
+              "time": 2,
+              "cost": 5.0,
+              "beta": 0.06398329620643331
+            }
+          }
+        },
+        {
+          "id": "138",
+          "value": 5.44,
+          "weight": 4,
+          "modes": {
+            "H": {
+              "time": 4,
+              "cost": 7.2,
+              "beta": 0.031976724205929695
+            }
+          }
+        },
+        {
+          "id": "139",
+          "value": 16.05,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 2,
+              "cost": 3.9,
+              "beta": 0
+            }
+          }
+        },
+        {
+          "id": "140",
+          "value": 13.8,
+          "weight": 2,
+          "modes": {
+            "R": {
+              "time": 4,
+              "cost": 6.3,
+              "beta": 0
+            }
+          }
+        }
+      ],
+      "precedence": [
+        [
+          "124",
+          "128"
+        ],
+        [
+          "129",
+          "132"
+        ],
+        [
+          "129",
+          "135"
+        ],
+        [
+          "133",
+          "135"
+        ]
+      ],
+      "required_tasks": [
+        "121",
+        "122",
+        "123",
+        "124"
+      ],
+      "min_recovery": 19
+    }
+  ]
+}

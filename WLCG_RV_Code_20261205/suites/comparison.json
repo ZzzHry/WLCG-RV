@@ -1,0 +1,86 @@
+[
+  {
+    "case": "n20_s2101",
+    "input": "instances/comparison/n20_s2101.json",
+    "methods": [
+      "soa",
+      "dmshoa",
+      "eooa",
+      "ardo",
+      "zoa",
+      "wlcg-rv"
+    ],
+    "seconds": 60,
+    "sha256": "67067fa530ea5732689b932f49ef3eda67ac3421618435b529a4927f7d0c9dfd"
+  },
+  {
+    "case": "n20_s2203",
+    "input": "instances/comparison/n20_s2203.json",
+    "methods": [
+      "soa",
+      "dmshoa",
+      "eooa",
+      "ardo",
+      "zoa",
+      "wlcg-rv"
+    ],
+    "seconds": 60,
+    "sha256": "b28d0e95001a39e20a7fb0bfe59e88889578e846626e08f8c1b9feeed800c821"
+  },
+  {
+    "case": "n40_s2203",
+    "input": "instances/comparison/n40_s2203.json",
+    "methods": [
+      "soa",
+      "dmshoa",
+      "eooa",
+      "ardo",
+      "zoa",
+      "wlcg-rv"
+    ],
+    "seconds": 120,
+    "sha256": "f28770a52be301daf2816a729ba7e325ec0412f94c237a902d0c927b5d64d5f2"
+  },
+  {
+    "case": "n20_s2309",
+    "input": "instances/comparison/n20_s2309.json",
+    "methods": [
+      "soa",
+      "dmshoa",
+      "eooa",
+      "ardo",
+      "zoa",
+      "wlcg-rv"
+    ],
+    "seconds": 60,
+    "sha256": "c767847c79d8e33ad807ebabad023350e4d248aba28b8aef2a69bb276d4c0415"
+  },
+  {
+    "case": "n40_s2309",
+    "input": "instances/comparison/n40_s2309.json",
+    "methods": [
+      "soa",
+      "dmshoa",
+      "eooa",
+      "ardo",
+      "zoa",
+      "wlcg-rv"
+    ],
+    "seconds": 120,
+    "sha256": "b898cb708238cacc37b5527fe52b9921c927d12df4d7ba1460a8b91e3e5678ad"
+  },
+  {
+    "case": "n40_s2411",
+    "input": "instances/comparison/n40_s2411.json",
+    "methods": [
+      "soa",
+      "dmshoa",
+      "eooa",
+      "ardo",
+      "zoa",
+      "wlcg-rv"
+    ],
+    "seconds": 120,
+    "sha256": "0fb4a757d6ec9abbf76fe1c67dc18ba6a885c86a7c95e2b3e3552b08f75d5c07"
+  }
+]

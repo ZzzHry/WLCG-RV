@@ -1,0 +1,16 @@
+{
+  "method": "joint",
+  "lb": 829.69,
+  "ub": 903.4465058261035,
+  "gap_percent": 8.889646232460729,
+  "proven": false,
+  "cg_lb": 801.8900000000002,
+  "joint_calls": 4,
+  "joint_gain": 27.79999999999984,
+  "dp_updates": 13,
+  "human_used": 8,
+  "robot_used": 11,
+  "selected_tasks": 104,
+  "rounds": 3,
+  "worker_seconds": 57.90462230000412
+}

@@ -1,0 +1,16 @@
+{
+  "case": "n40_s2309",
+  "input": "sub\\exp\\fig8_2026_papers_20261128\\inputs\\n40_s2309.json",
+  "method": "ardo",
+  "seed": 29,
+  "budget": 120,
+  "outer_elapsed": 116.73915670000133,
+  "timely": true,
+  "exit_code": 0,
+  "profit": 1407.1100000000001,
+  "initial": 1314.0800000000002,
+  "population_profit": 1379.48,
+  "evaluations": 131,
+  "requests": 141,
+  "raw_sha256": "ee48fd6ee972b1269ada4eaeab04e0b67f7cbea6cee46eb3cc1fbf45b75235e2"
+}
