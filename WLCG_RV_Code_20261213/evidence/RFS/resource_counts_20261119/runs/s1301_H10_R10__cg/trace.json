@@ -1,0 +1,32 @@
+[
+  {
+    "seconds": 2.434276999993017,
+    "kind": "initial_economic_bound",
+    "lb": null,
+    "ub": 876.7515490449897
+  },
+  {
+    "seconds": 2.8258877000043867,
+    "kind": "complete_pricing_bound",
+    "lb": null,
+    "ub": 876.7515490449897
+  },
+  {
+    "seconds": 2.9696269999985816,
+    "kind": "verified_integer",
+    "lb": 647.69,
+    "ub": 876.7515490449897
+  },
+  {
+    "seconds": 57.447738899994874,
+    "kind": "complete_pricing_bound",
+    "lb": 647.69,
+    "ub": 876.7515490449897
+  },
+  {
+    "seconds": 57.44822849999764,
+    "kind": "cg_finished",
+    "lb": 647.69,
+    "ub": 876.7515490449897
+  }
+]

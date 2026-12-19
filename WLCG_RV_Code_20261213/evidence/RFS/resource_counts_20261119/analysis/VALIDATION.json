@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "runs": 54,
+  "input_cases": 27,
+  "all_timely": true,
+  "all_original_audits": true,
+  "all_prespecified_points_included": true,
+  "paired_input_hashes": "PASS",
+  "budget_seconds": 60,
+  "independent_task_seeds": 3
+}

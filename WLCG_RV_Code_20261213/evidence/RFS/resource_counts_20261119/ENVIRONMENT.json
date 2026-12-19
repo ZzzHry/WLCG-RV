@@ -1,0 +1,8 @@
+{
+  "study_date": "2026-11-19",
+  "processor": "11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz",
+  "solver": "CPLEX 22.1.1",
+  "solver_threads": 1,
+  "solver_seed": 11,
+  "outer_seconds": 60
+}

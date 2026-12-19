@@ -1,0 +1,112 @@
+{
+  "phase": "stopped_at_user_request",
+  "completed_workers": 5,
+  "expected_workers": 6,
+  "all_returned_runs_audited": true,
+  "failed_attempts": [
+    {
+      "batch": "formal",
+      "case": "tasks600_lines30_conflict_seed32",
+      "end_to_end_seconds": 3605.062971799998,
+      "timely": false,
+      "hard_stop": true,
+      "exit_code": 1
+    },
+    {
+      "batch": "remaining600",
+      "case": "tasks600_lines30_conflict_seed32",
+      "end_to_end_seconds": 3720.0365517000027,
+      "timely": false,
+      "hard_stop": true,
+      "exit_code": 1
+    }
+  ],
+  "rows": [
+    {
+      "tasks": 200,
+      "lines": 10,
+      "seed": 32,
+      "method": "compact_plain",
+      "profit": 1665.7999999999997,
+      "upper_bound": 1740.040870801874,
+      "gap_percent": 4.4567697683920215,
+      "actual_seconds": 3602.8923322000046,
+      "budget_seconds": 3600,
+      "proven": false,
+      "infeasible_proven": false,
+      "timely": false,
+      "status": "time_limit",
+      "audit_pass": true,
+      "batch": "formal"
+    },
+    {
+      "tasks": 200,
+      "lines": 10,
+      "seed": 32,
+      "method": "balanced_bound",
+      "profit": 1669.8899999999999,
+      "upper_bound": 1669.89,
+      "gap_percent": 1.3616087014308252e-14,
+      "actual_seconds": 149.64419720000296,
+      "budget_seconds": 3600,
+      "proven": true,
+      "infeasible_proven": false,
+      "timely": true,
+      "status": "optimal_within_tolerance",
+      "audit_pass": true,
+      "batch": "formal"
+    },
+    {
+      "tasks": 400,
+      "lines": 20,
+      "seed": 32,
+      "method": "balanced_bound",
+      "profit": 3227.1799999999994,
+      "upper_bound": 3227.18,
+      "gap_percent": 1.4091167858206366e-14,
+      "actual_seconds": 334.14413729999796,
+      "budget_seconds": 3600,
+      "proven": true,
+      "infeasible_proven": false,
+      "timely": true,
+      "status": "optimal_within_tolerance",
+      "audit_pass": true,
+      "batch": "formal"
+    },
+    {
+      "tasks": 400,
+      "lines": 20,
+      "seed": 32,
+      "method": "compact_plain",
+      "profit": 3193.6400000000003,
+      "upper_bound": 3379.1606139264713,
+      "gap_percent": 5.809064701296045,
+      "actual_seconds": 3600.7070796999906,
+      "budget_seconds": 3600,
+      "proven": false,
+      "infeasible_proven": false,
+      "timely": false,
+      "status": "time_limit",
+      "audit_pass": true,
+      "batch": "formal"
+    },
+    {
+      "tasks": 600,
+      "lines": 30,
+      "seed": 32,
+      "method": "balanced_bound",
+      "profit": 4785.790000000002,
+      "upper_bound": 4785.790000000001,
+      "gap_percent": 0.0,
+      "actual_seconds": 2091.1435400000046,
+      "budget_seconds": 3600,
+      "proven": true,
+      "infeasible_proven": false,
+      "timely": true,
+      "status": "optimal_within_tolerance",
+      "audit_pass": true,
+      "batch": "remaining600"
+    }
+  ],
+  "missing_result": "600-task Compact has no saved independently verifiable final result; no further retry requested."
+}

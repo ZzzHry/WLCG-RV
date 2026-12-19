@@ -1,0 +1,92 @@
+[
+  {
+    "seconds": 2.3930007000017213,
+    "kind": "initial_economic_bound",
+    "lb": null,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 2.7299602999992203,
+    "kind": "complete_pricing_bound",
+    "lb": null,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 2.93257019999146,
+    "kind": "verified_integer",
+    "lb": 717.01,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 3.749653099992429,
+    "kind": "complete_pricing_bound",
+    "lb": 717.01,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 4.936908000003314,
+    "kind": "verified_integer",
+    "lb": 816.9699999999999,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 17.346715399995446,
+    "kind": "verified_integer",
+    "lb": 826.8399999999999,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 17.346807099995203,
+    "kind": "complete_pricing_bound",
+    "lb": 826.8399999999999,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 22.59503319999203,
+    "kind": "verified_integer",
+    "lb": 847.5400000000001,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 40.31928579999658,
+    "kind": "complete_pricing_bound",
+    "lb": 847.5400000000001,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 40.319720500003314,
+    "kind": "cg_finished",
+    "lb": 847.5400000000001,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 40.43800919999194,
+    "kind": "final_pool_dp",
+    "lb": 847.5400000000001,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 44.9782542999892,
+    "kind": "integer_guided_recovery",
+    "lb": 850.8299999999999,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 49.45955159999721,
+    "kind": "integer_guided_recovery",
+    "lb": 852.3399999999999,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 53.795817599995644,
+    "kind": "integer_guided_recovery",
+    "lb": 852.3399999999999,
+    "ub": 903.4465058261035
+  },
+  {
+    "seconds": 57.917750499997055,
+    "kind": "integer_guided_recovery",
+    "lb": 853.54,
+    "ub": 903.4465058261035
+  }
+]

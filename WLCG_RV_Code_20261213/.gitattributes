@@ -1,0 +1,2 @@
+# Keep deposited bytes intact so MANIFEST.json also works in Git checkouts.
+* -text

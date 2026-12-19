@@ -1,0 +1,10 @@
+{
+  "runs": 45,
+  "all_audits": true,
+  "all_timely": true,
+  "independent_task_seeds": 3,
+  "all_prespecified_cases_included": true,
+  "trace_consistency": "PASS",
+  "equal_outer_budget_seconds": 30,
+  "manuscript_modified": false
+}

@@ -1,0 +1,6 @@
+﻿tasks,lines,seed,method,profit,upper_bound,gap_percent,actual_seconds,budget_seconds,proven,infeasible_proven,timely,status,audit_pass,batch
+200,10,32,compact_plain,1665.7999999999997,1740.040870801874,4.4567697683920215,3602.8923322000046,3600,False,False,False,time_limit,True,formal
+200,10,32,balanced_bound,1669.8899999999999,1669.89,1.3616087014308252e-14,149.64419720000296,3600,True,False,True,optimal_within_tolerance,True,formal
+400,20,32,balanced_bound,3227.1799999999994,3227.18,1.4091167858206366e-14,334.14413729999796,3600,True,False,True,optimal_within_tolerance,True,formal
+400,20,32,compact_plain,3193.6400000000003,3379.1606139264713,5.809064701296045,3600.7070796999906,3600,False,False,False,time_limit,True,formal
+600,30,32,balanced_bound,4785.790000000002,4785.790000000001,0.0,2091.1435400000046,3600,True,False,True,optimal_within_tolerance,True,remaining600

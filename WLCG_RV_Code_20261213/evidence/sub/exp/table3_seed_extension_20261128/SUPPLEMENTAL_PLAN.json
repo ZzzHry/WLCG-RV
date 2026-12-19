@@ -1,0 +1,9 @@
+{
+  "reason": "Initial run 41 returned at 30.084 seconds; strict 30-second timing is retained.",
+  "trigger": "After all 105 initial runs finish, include every new input with any successfully audited method having e2e_seconds > 30. Trigger uses timing only, not profit.",
+  "repetitions": "For each affected input, run two complete additional blocks of cg/dp/joint, regardless of whether the first block is timely.",
+  "configuration": "Identical input bytes, frozen original worker, 28-second internal controller, 30-second outer target, CPLEX threads=1 and seed=11.",
+  "retention": "Keep the complete initial 105-run series unchanged. Keep both supplementary blocks, including late or weaker runs.",
+  "secondary_display_rule": "A separately labelled budget-verified table may use the first complete supplementary block whose three methods all return feasible verified solutions within 30 seconds. Never select by profit. If neither block qualifies, leave that input unresolved.",
+  "inference": "The budget-verified table is a technical follow-up, not a replacement of the initial series or an estimate of first-attempt overrun probability. All initial overruns remain reported."
+}

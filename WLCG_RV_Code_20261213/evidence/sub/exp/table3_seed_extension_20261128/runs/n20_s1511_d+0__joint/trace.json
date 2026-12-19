@@ -1,0 +1,110 @@
+[
+  {
+    "seconds": 2.2751567999948747,
+    "kind": "initial_economic_bound",
+    "lb": null,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 2.49647809995804,
+    "kind": "verified_integer",
+    "lb": 419.87999999999994,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 2.6359717999584973,
+    "kind": "verified_integer",
+    "lb": 447.96,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 2.785727799986489,
+    "kind": "verified_integer",
+    "lb": 466.28,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 2.785759499995038,
+    "kind": "complete_pricing_bound",
+    "lb": 466.28,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 10.153295899974182,
+    "kind": "complete_pricing_bound",
+    "lb": 466.28,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 12.434868999989703,
+    "kind": "verified_integer",
+    "lb": 540.1200000000001,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 13.988927599973977,
+    "kind": "verified_integer",
+    "lb": 543.8200000000002,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 17.81679539999459,
+    "kind": "verified_integer",
+    "lb": 545.52,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 17.81685879995348,
+    "kind": "complete_pricing_bound",
+    "lb": 545.52,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 18.676287200010847,
+    "kind": "verified_integer",
+    "lb": 546.11,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 19.207165299972985,
+    "kind": "complete_pricing_bound",
+    "lb": 546.11,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 19.207239000010304,
+    "kind": "cg_finished",
+    "lb": 546.11,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 19.30402059998596,
+    "kind": "final_pool_dp",
+    "lb": 546.11,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 21.587246000010055,
+    "kind": "integer_guided_recovery",
+    "lb": 546.11,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 23.78295659995638,
+    "kind": "integer_guided_recovery",
+    "lb": 546.11,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 25.90074569999706,
+    "kind": "integer_guided_recovery",
+    "lb": 546.11,
+    "ub": 582.107843230469
+  },
+  {
+    "seconds": 27.828692799957935,
+    "kind": "integer_guided_recovery",
+    "lb": 546.11,
+    "ub": 582.107843230469
+  }
+]

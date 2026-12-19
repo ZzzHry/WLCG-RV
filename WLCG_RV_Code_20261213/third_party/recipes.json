@@ -1,0 +1,68 @@
+[
+  {
+    "repo": "MohammedQaraad/SOA",
+    "commit": "3bec26756803b57130f604460308549c9fca4a6a",
+    "remote": "SOA.ipynb",
+    "url": "https://raw.githubusercontent.com/MohammedQaraad/SOA/3bec26756803b57130f604460308549c9fca4a6a/SOA.ipynb",
+    "download_sha256": "24873a1b021f12fea25e7dd42e0b507ec1ac1720599043fa3bf6cc33ee4e1e83",
+    "notebook": true,
+    "operations": [
+      [
+        0,
+        10,
+        [
+          "import random, numpy, math, time\n"
+        ]
+      ],
+      [
+        26,
+        33,
+        []
+      ],
+      [
+        84,
+        85,
+        [
+          "            Xnew = X[i,:].copy() if abs(dfX-dfXbest) < 1e-12 else Best_X-(dfXbest*(X[i,:]-Best_X))/(dfX-dfXbest) #secant equation\n"
+        ]
+      ],
+      [
+        128,
+        209,
+        []
+      ]
+    ],
+    "target": "src/sub/exp/fig8_2026_papers_20261128/sources/SOA/kernel_safe.py",
+    "target_sha256": "e3bed5d2f75c5fe9262183e5c3f0728a4a43ec716932606af43224cfc642551a"
+  },
+  {
+    "repo": "imaberro/Surgical-Scheduling-GA-dPSO-SBOA-dMSHOA",
+    "commit": "0d82533375781c29e7b872e4d4981ac9c0c1569e",
+    "remote": "algorithms/dmshoa.py",
+    "url": "https://raw.githubusercontent.com/imaberro/Surgical-Scheduling-GA-dPSO-SBOA-dMSHOA/0d82533375781c29e7b872e4d4981ac9c0c1569e/algorithms/dmshoa.py",
+    "download_sha256": "435a2f20c37b19e408f467c1e5af9a3a33f61e4878df41af9206dceec2485c09",
+    "notebook": false,
+    "operations": [],
+    "target": "src/sub/exp/fig8_2026_papers_20261128/sources/Surgical-Scheduling-GA-dPSO-SBOA-dMSHOA/algorithms/dmshoa.py",
+    "target_sha256": "435a2f20c37b19e408f467c1e5af9a3a33f61e4878df41af9206dceec2485c09"
+  },
+  {
+    "repo": "Yacine-Bouali/Enhanced-Osprey-Optimization-Algorithm-EOOA-Python-code",
+    "commit": "5a0a02e7289cc399b9e0a7a0d9b9f665f13b675d",
+    "remote": "EOOA.py",
+    "url": "https://raw.githubusercontent.com/Yacine-Bouali/Enhanced-Osprey-Optimization-Algorithm-EOOA-Python-code/5a0a02e7289cc399b9e0a7a0d9b9f665f13b675d/EOOA.py",
+    "download_sha256": "71d49b2c2c80178e936d875297b7ca97f637373e6f163f41f7efd9e5825d8307",
+    "notebook": false,
+    "operations": [
+      [
+        70,
+        71,
+        [
+          "        alpha_t = np.exp(-lambda_ * progress() ** 2)   # alpha_t in (0, 1]\n"
+        ]
+      ]
+    ],
+    "target": "src/sub/exp/fig8_five_20261128/sources/Enhanced-Osprey-Optimization-Algorithm-EOOA-Python-code/EOOA_timed.py",
+    "target_sha256": "912f734bde29005417b9f4e64cbe4c0117d3e215e2229a86c44a5d159f974c31"
+  }
+]

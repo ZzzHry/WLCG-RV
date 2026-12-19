@@ -1,0 +1,8 @@
+{
+  "runs": 12,
+  "affected_inputs": [
+    "n30_s1607_d+2",
+    "n30_s1709_d+0"
+  ],
+  "all_records_retained": true
+}

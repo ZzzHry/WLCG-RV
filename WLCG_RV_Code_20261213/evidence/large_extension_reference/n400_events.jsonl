@@ -1,0 +1,14 @@
+{"seconds": 12.298317800014047, "kind": "initial_economic_bound", "lower_bound": null, "upper_bound": 3379.8295141530093, "columns": 20}
+{"seconds": 14.944087500000023, "kind": "complete_pricing_bound", "lower_bound": null, "upper_bound": 3379.8295141530093, "columns": 40}
+{"seconds": 15.58774970000377, "kind": "verified_integer", "lower_bound": 2973.2799999999997, "upper_bound": 3379.8295141530093, "columns": 40}
+{"seconds": 65.40332590001344, "kind": "complete_pricing_bound", "lower_bound": 2973.2799999999997, "upper_bound": 3379.8295141530093, "columns": 57}
+{"seconds": 65.92766200000187, "kind": "verified_integer", "lower_bound": 3121.54, "upper_bound": 3379.8295141530093, "columns": 57}
+{"seconds": 126.3601328000077, "kind": "complete_pricing_bound", "lower_bound": 3121.54, "upper_bound": 3379.8295141530093, "columns": 77}
+{"seconds": 126.8219417000073, "kind": "verified_integer", "lower_bound": 3185.2499999999995, "upper_bound": 3379.8295141530093, "columns": 77}
+{"seconds": 198.7840714000049, "kind": "complete_pricing_bound", "lower_bound": 3185.2499999999995, "upper_bound": 3236.8999999999996, "columns": 85}
+{"seconds": 199.19234960000904, "kind": "verified_integer", "lower_bound": 3227.1799999999994, "upper_bound": 3236.8999999999996, "columns": 85}
+{"seconds": 330.5787429000047, "kind": "complete_pricing_bound", "lower_bound": 3227.1799999999994, "upper_bound": 3227.18, "columns": 85}
+{"seconds": 330.5964738000039, "kind": "cg_finished", "lower_bound": 3227.1799999999994, "upper_bound": 3227.18, "columns": 85}
+{"seconds": 331.88920730000245, "kind": "profile_account", "lower_bound": 3227.1799999999994, "upper_bound": 3227.18, "queries": 0}
+{"seconds": 333.8142169000057, "kind": "profile_account", "lower_bound": 3227.1799999999994, "upper_bound": 3227.18, "queries": 0}
+{"seconds": 333.81617130000086, "kind": "balanced_economic_bound_refinement", "lower_bound": 3227.1799999999994, "upper_bound": 3227.18}

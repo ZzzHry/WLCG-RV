@@ -1,0 +1,82 @@
+{
+  "runs": 90,
+  "task_seeds_per_group": 10,
+  "panels": [
+    {
+      "tasks": 80,
+      "common_start_seconds": 3.4200679999776185,
+      "runs": 30,
+      "n_per_method": 10,
+      "grid_events": 297,
+      "spread_display": "Mean-only; sample SD exported and final SD reported in TABLE III."
+    },
+    {
+      "tasks": 120,
+      "common_start_seconds": 3.4345443000202067,
+      "runs": 30,
+      "n_per_method": 10,
+      "grid_events": 212,
+      "spread_display": "Mean-only; sample SD exported and final SD reported in TABLE III."
+    },
+    {
+      "tasks": 160,
+      "common_start_seconds": 4.507058200018946,
+      "runs": 30,
+      "n_per_method": 10,
+      "grid_events": 179,
+      "spread_display": "Mean-only; sample SD exported and final SD reported in TABLE III."
+    }
+  ],
+  "run_selection_sha256": "f13155276017d195cd361eaea6903b14dd60a3929a2e893f53eb9b311e17b31a",
+  "endpoints_match_table_iii": true,
+  "clock": "Original recorded controller event seconds; no startup-offset estimate.",
+  "aggregation": "Arithmetic mean over all ten instances at each event; no interpolation or smoothing.",
+  "early_return": "Final verified incumbent held through 30 seconds.",
+  "reference_followup_runs": [
+    {
+      "case": "n30_s1709_d+0",
+      "task_seed": "1709",
+      "tasks": "120",
+      "delta": "0",
+      "method": "dp",
+      "source": "supplemental_block_1",
+      "status": "valid",
+      "profit": "801.7199999999999",
+      "elapsed": "28.10713289998239",
+      "raw_sha256": "99587a282b593db83023abb3d4f774cb15721c93a9afba73e2e21d25b70c8964",
+      "raw_file": "sub/exp/table3_seed_extension_20261128/supplemental/runs/n30_s1709_d+0__b1__dp/result.json.zlib",
+      "controller_return_seconds": 27.55213610001374,
+      "input_sha256": "d7a73b20a67b44004d011be387dac822bf80a018f3197b0e242ace046608317f"
+    },
+    {
+      "case": "n30_s1709_d+0",
+      "task_seed": "1709",
+      "tasks": "120",
+      "delta": "0",
+      "method": "joint",
+      "source": "supplemental_block_1",
+      "status": "valid",
+      "profit": "815.24",
+      "elapsed": "26.61657730001025",
+      "raw_sha256": "c9b82b95de2fe61b28ac8cd8ab4c898c8057d9b52680408957dfa28b862486be",
+      "raw_file": "sub/exp/table3_seed_extension_20261128/supplemental/runs/n30_s1709_d+0__b1__joint/result.json.zlib",
+      "controller_return_seconds": 26.065962499997113,
+      "input_sha256": "d7a73b20a67b44004d011be387dac822bf80a018f3197b0e242ace046608317f"
+    },
+    {
+      "case": "n30_s1709_d+0",
+      "task_seed": "1709",
+      "tasks": "120",
+      "delta": "0",
+      "method": "cg",
+      "source": "supplemental_block_1",
+      "status": "valid",
+      "profit": "799.55",
+      "elapsed": "28.01172949996544",
+      "raw_sha256": "e29919279ef3953c7d689949ed3ec9942560fe91585aaf79bc7cbf9a7c2f9ac6",
+      "raw_file": "sub/exp/table3_seed_extension_20261128/supplemental/runs/n30_s1709_d+0__b1__cg/result.json.zlib",
+      "controller_return_seconds": 27.459946499962825,
+      "input_sha256": "d7a73b20a67b44004d011be387dac822bf80a018f3197b0e242ace046608317f"
+    }
+  ]
+}

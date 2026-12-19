@@ -1,0 +1,34 @@
+{
+  "schema_version": "experiment-plan-1",
+  "status": "NOT RUN",
+  "created_date": "2026-11-21",
+  "phase": "remaining600_retry",
+  "prerequisite": "User-authorized Table-I extension; same generator, 20 tasks and 8 stations per line; seed32; all outcomes retained.",
+  "algorithm_baseline": "Current unchanged Table-I stage11 worker / stage9 balanced_bound; source hashes recorded by runner",
+  "budget_seconds_per_run": 3600,
+  "persistence_reserve_seconds": 5,
+  "watchdog_grace_seconds": 120,
+  "solver": "cplex_py",
+  "solver_threads": 1,
+  "solver_seed": 11,
+  "mip_gap": 0,
+  "serial_execution": true,
+  "method_definitions": {
+    "compact_plain": "Original Compact MILP with CPLEX; no observation callback",
+    "balanced_bound": "sub/stage9/balanced_bound.py, frozen full configuration before running",
+    "independent": "Existing independent economic line MILPs; no CG or repair"
+  },
+  "cases": [
+    {
+      "input": "sub/exp/large3600_20261121/inputs/tasks600_lines30_conflict_seed32.json",
+      "methods": [
+        "balanced_bound",
+        "compact_plain"
+      ]
+    }
+  ],
+  "expected_runs": 2,
+  "nominal_budget_sum_seconds": 7200,
+  "notes": "This is a plan, not an execution record. Runner must freeze input bytes and full algorithm settings before execution. Never replace planned cases based on performance.",
+  "recovery_note": "Original 600 compact was killed after 3605s without summary. Preserve it; solver budget unchanged, allow cleanup; all overruns recorded."
+}

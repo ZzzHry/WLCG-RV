@@ -1,0 +1,32 @@
+[
+  {
+    "case": "tasks120_lines06_ratio80_seed32",
+    "input": "instances/robustness/tasks120_lines06_ratio80_seed32.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 180,
+    "sha256": "31069e9b491c73d1c40bc5edafe02f4e069494255567bfe5cdbc62d68489251b"
+  },
+  {
+    "case": "tasks120_lines06_ratio80_seed33",
+    "input": "instances/robustness/tasks120_lines06_ratio80_seed33.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 180,
+    "sha256": "d550f60917a565ce441f97e7b9a56fa6ecc4db53de9e2200bb96eafe6e8c4f7b"
+  },
+  {
+    "case": "tasks120_lines06_ratio80_seed34",
+    "input": "instances/robustness/tasks120_lines06_ratio80_seed34.json",
+    "methods": [
+      "compact",
+      "certification"
+    ],
+    "seconds": 180,
+    "sha256": "cd9803b47b1e631023e68fd53adf342f389f56210f3fcd824012cf3a044a50a4"
+  }
+]

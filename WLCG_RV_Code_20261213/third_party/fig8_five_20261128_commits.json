@@ -1,0 +1,23 @@
+{
+  "eooa": {
+    "repo": "Yacine-Bouali/Enhanced-Osprey-Optimization-Algorithm-EOOA-Python-code",
+    "commit": "5a0a02e7289cc399b9e0a7a0d9b9f665f13b675d",
+    "tree": "6594cd253d54f91d01d9210b1158044d62399aa0",
+    "date": "2026-08-03T15:47:50Z",
+    "doi": "10.3390/biomimetics11080545"
+  },
+  "ardo": {
+    "repo": "windchantofjade/ARDO-optimizer",
+    "commit": "bbad85b126d272fbe174939b2dcad34d84eaccdf",
+    "tree": "36817a289decf1d42d5166fa233d0c15081b45bc",
+    "date": "2026-07-13T15:51:10Z",
+    "doi": "10.1016/j.swevo.2026.102438"
+  },
+  "zoa": {
+    "repo": "amirali9776/ZOA-BTS",
+    "commit": "4954ade97f6c7f726f2d40460c823db743473ee3",
+    "tree": "8d1286c36ba7b30ca8d83353cd3e363222d0b343",
+    "date": "2026-10-16T06:55:19Z",
+    "doi": "10.1016/j.rineng.2026.111596"
+  }
+}

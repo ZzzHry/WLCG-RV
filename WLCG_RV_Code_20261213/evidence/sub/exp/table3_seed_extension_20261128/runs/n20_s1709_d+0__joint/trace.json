@@ -1,0 +1,92 @@
+[
+  {
+    "seconds": 2.6937058999901637,
+    "kind": "initial_economic_bound",
+    "lb": null,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 3.2498649999615736,
+    "kind": "verified_integer",
+    "lb": 292.76,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 3.480334599968046,
+    "kind": "verified_integer",
+    "lb": 307.22,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 3.718472499982454,
+    "kind": "verified_integer",
+    "lb": 340.99,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 3.718506700010039,
+    "kind": "complete_pricing_bound",
+    "lb": 340.99,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 11.893957399995998,
+    "kind": "verified_integer",
+    "lb": 431.8199999999999,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 13.838731299969368,
+    "kind": "complete_pricing_bound",
+    "lb": 431.8199999999999,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 15.56470069999341,
+    "kind": "verified_integer",
+    "lb": 431.9199999999999,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 19.17134389997227,
+    "kind": "complete_pricing_bound",
+    "lb": 431.9199999999999,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 19.338279099960346,
+    "kind": "cg_finished",
+    "lb": 431.9199999999999,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 19.50115349999396,
+    "kind": "final_pool_dp",
+    "lb": 431.9199999999999,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 21.902565099997446,
+    "kind": "integer_guided_recovery",
+    "lb": 450.54,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 24.1478550999891,
+    "kind": "integer_guided_recovery",
+    "lb": 458.56999999999994,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 24.917406099964865,
+    "kind": "integer_guided_recovery",
+    "lb": 469.74,
+    "ub": 519.4689832677022
+  },
+  {
+    "seconds": 26.235235599975567,
+    "kind": "integer_guided_recovery",
+    "lb": 478.09999999999997,
+    "ub": 519.4689832677022
+  }
+]
